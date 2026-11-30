@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-29T18:57:27.587Z",
+ "diperbarui": "2026-11-30T01:05:51.938Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,20 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-11-29T18:57:27.587Z",
+   "diambil": "2026-11-30T01:05:51.938Z",
    "berita": [
+    {
+     "judul": "TBS Energi (TOBA) Gandeng PLN Dirikan Perusahaan Energi Terbarukan, Injek Dana Segini",
+     "tautan": "http://investortrust.id/market/124033/tbs-energi-toba-gandeng-pln-dirikan-perusahaan-energi-terbarukan-injek-dana-segini",
+     "waktu": "2026-11-29T23:40:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IHSG Berpeluang Lanjutkan Rebound Pekan Ini, Tiga Saham Dipimpin BUMI Layak Dilirik",
+     "tautan": "http://investortrust.id/market/124032/ihsg-berpeluang-lanjutkan-rebound-pekan-ini-tiga-saham-dipimpin-bumi-layak-dilirik",
+     "waktu": "2026-11-29T22:45:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Economists Temper Danantara’s Rp 203.4 Trillion Profit, Urge Efficiency Beyond Foundation Year",
      "tautan": "http://investortrust.id/market/123998/economists-temper-danantaras-rp-2034-trillion-profit-urge-efficiency-beyond-foundation-year",
@@ -56,18 +68,6 @@
      "tautan": "http://investortrust.id/market/123924/saham-total-totl-masih-menarik-target-rp1900-meski-proyek-data-center-melambat",
      "waktu": "2026-11-28T04:55:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "BEI Evaluasi Indeks Saham, AMMN dan INCO Masuk JII, MDKA Masuk SRI-KEHATI",
-     "tautan": "http://investortrust.id/market/123922/bei-evaluasi-indeks-saham-ammn-dan-inco-masuk-jii-mdka-masuk-sri-kehati",
-     "waktu": "2026-11-28T04:01:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Pemodal Asing Asing Kembali Borong Saham, BBCA Pimpin Net Buy Rp 1,47 Triliun",
-     "tautan": "http://investortrust.id/market/123921/pemodal-asing-asing-kembali-borong-saham-bbca-pimpin-net-buy-rp-1-47-triliun",
-     "waktu": "2026-11-28T03:10:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-11-29T18:57:27.587Z",
+   "diambil": "2026-11-30T01:05:51.938Z",
    "berita": [
     {
      "judul": "Menko Airlangga: Dinamika Perdagangan Global Perkuat Momentum Penyelesaian IEU-CEPA",
@@ -147,8 +147,20 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-11-29T18:57:27.587Z",
+   "diambil": "2026-11-30T01:05:51.938Z",
    "berita": [
+    {
+     "judul": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+     "tautan": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-11-30T00:02:13.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "What's a tax code? And why you should check yours",
+     "tautan": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-11-30T00:01:31.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
      "tautan": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
@@ -156,9 +168,21 @@
      "situs": "BBC News"
     },
     {
+     "judul": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+     "tautan": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-11-28T01:12:28.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Faisal Islam: Why Trump's new tariffs are less of a threat",
      "tautan": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-11-26T19:55:58.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Why is there a shortage of 'wizard' elevator mechanics?",
+     "tautan": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-11-27T00:02:19.000Z",
      "situs": "BBC News"
     },
     {
@@ -180,12 +204,6 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Why is there a shortage of 'wizard' elevator mechanics?",
-     "tautan": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-11-27T00:02:19.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "Why solo dining is a rising self-care trend",
      "tautan": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-11-29T14:37:52.000Z",
@@ -204,39 +222,21 @@
      "situs": "BBC News"
     },
     {
-     "judul": "New boss appointed to lead Travelodge",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-11-26T12:03:49.000Z",
+     "judul": "Guitar wars - the transatlantic battle over the Stratocaster",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-11-26T00:01:37.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "When will Poundland shops close? Five key questions answered",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-11-26T17:21:21.000Z",
+     "judul": "Why tiny cars are taking off across Europe",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-11-25T00:34:05.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Norse Atlantic suspends all flights as it faces potential collapse",
-     "tautan": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-11-26T14:28:22.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Drivers over 70 face eye tests every three years under new plans",
-     "tautan": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-11-26T11:21:45.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "New UK-EU treaty has 10-year termination clause",
-     "tautan": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-11-26T15:23:17.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Car finance compensation payments explained",
-     "tautan": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-11-26T09:39:50.000Z",
+     "judul": "I pay £250 a month for someone else to do my life admin - it's worth it",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-11-24T00:01:04.000Z",
      "situs": "BBC News"
     }
    ]
