@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T17:13:50.171Z",
+ "diperbarui": "2026-12-04T23:59:38.830Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-04T17:13:50.171Z",
+   "diambil": "2026-12-04T23:59:38.830Z",
    "berita": [
+    {
+     "judul": "Baterai Nikel Janjikan untuk Mobil Jarak Jauh, Harita Sudah Ekspor Bahan Baterai dan Baja",
+     "tautan": "http://investortrust.id/market/124649/baterai-nikel-janjikan-untuk-mobil-jarak-jauh-harita-sudah-ekspor-bahan-baterai-dan-baja",
+     "waktu": "2026-12-04T17:05:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Pertama di ASEAN, Tambang dan Pengolahan Nikel Harita di Obi Jalani Audit Terpadu IRMA",
      "tautan": "http://investortrust.id/market/124648/pertama-di-asean-tambang-dan-pengolahan-nikel-harita-di-obi-jalani-audit-terpadu-irma",
@@ -62,12 +68,6 @@
      "tautan": "http://investortrust.id/market/124593/perkuat-struktur-keuangan-modernland-realty-mdln-sepakati-penyelesaian-kewajiban-usd-notes",
      "waktu": "2026-12-04T07:03:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Ekspansi Pasar Asia Tenggara, RLCO Rekrut Eks Bos Merek SmoothE dan Dentiste Jadi Direktur",
-     "tautan": "http://investortrust.id/market/124588/ekspansi-pasar-asia-tenggara-rlco-rekrut-eks-bos-merek-smoothe-dan-dentiste-jadi-direktur",
-     "waktu": "2026-12-04T06:23:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-04T17:13:50.171Z",
+   "diambil": "2026-12-04T23:59:38.830Z",
    "berita": [
     {
      "judul": "KEK Pariwisata Perkuat Daya Saing Destinasi dan Dorong Pemerataan Investasi di Daerah",
@@ -147,18 +147,18 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-04T17:13:50.171Z",
+   "diambil": "2026-12-04T23:59:38.830Z",
    "berita": [
     {
      "judul": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
      "tautan": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T17:01:21.000Z",
+     "waktu": "2026-12-04T21:14:42.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "OECD upgrades UK growth outlook but says inflation risks remain",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T12:17:21.000Z",
+     "judul": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T21:13:36.000Z",
      "situs": "BBC News"
     },
     {
@@ -174,9 +174,9 @@
      "situs": "BBC News"
     },
     {
-     "judul": "The biggest revelations of Jensen Huang's week in Washington",
-     "tautan": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-03T22:51:27.000Z",
+     "judul": "OECD upgrades UK growth outlook but says inflation risks remain",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T12:17:21.000Z",
      "situs": "BBC News"
     },
     {
@@ -186,15 +186,27 @@
      "situs": "BBC News"
     },
     {
+     "judul": "State pension and child maintenance sites back online after cyber-attack",
+     "tautan": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T19:29:18.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Chancellor confirms £1.2bn miners' pension cash move",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T20:51:29.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
      "tautan": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-04T00:09:49.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "tautan": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T12:41:08.000Z",
+     "judul": "The biggest revelations of Jensen Huang's week in Washington",
+     "tautan": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-03T22:51:27.000Z",
      "situs": "BBC News"
     },
     {
@@ -210,6 +222,12 @@
      "situs": "BBC News"
     },
     {
+     "judul": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T12:41:08.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Designer Sir Paul Smith pledges estate to foundation",
      "tautan": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-04T12:37:44.000Z",
@@ -219,24 +237,6 @@
      "judul": "Who are the winners and losers from the Scottish Budget?",
      "tautan": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-04T06:26:00.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Electricity grid operator boss resigns as government backs fresh leadership",
-     "tautan": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-03T17:49:22.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Petrol prices fall 16p in November in biggest monthly drop on record",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-03T07:12:58.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "China seeks to regulate relationships between humans and robots",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-03T18:53:03.000Z",
      "situs": "BBC News"
     }
    ]
