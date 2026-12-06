@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-05T22:44:34.747Z",
+ "diperbarui": "2026-12-06T03:38:30.265Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-05T22:44:34.747Z",
+   "diambil": "2026-12-06T03:38:30.265Z",
    "berita": [
     {
      "judul": "Bitcoin Terkoreksi 50% dalam Setahun, Elon Musk dan CZ Tetap Optimistis terhadap Prospek Aset Kripto",
@@ -77,8 +77,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-05T22:44:34.747Z",
+   "diambil": "2026-12-06T03:38:30.265Z",
    "berita": [
+    {
+     "judul": "Pemerintah Perkuat Literasi Keuangan Syariah dan Siapkan Stimulus Rp1,28 Triliun Perluas Akses Perbankan",
+     "tautan": "http://investortrust.id/macro/124710/pemerintah-perkuat-literasi-keuangan-syariah-dan-siapkan-stimulus-rp1-28-triliun-perluas-akses-perbankan",
+     "waktu": "2026-12-06T03:24:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Ini Strategi ASABRI Mengelola Investasi Dana Prajurit TNI dan Anggota Polri",
      "tautan": "http://investortrust.id/macro/124682/ini-strategi-asabri-mengelola-investasi-dana-prajurit-tni-dan-anggota-polri",
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/124466/umkm-dan-masyarakat-nikmati-manfaat-belanja-perpajakan-pemerintah-pada-2025",
      "waktu": "2026-12-03T07:40:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Belanja Perpajakan 2025 Sentuh Rp 523,6 Triliun atau 2,2% PDB",
-     "tautan": "http://investortrust.id/macro/124452/belanja-perpajakan-2025-sentuh-rp-523-6-triliun-atau-2-2-pdb",
-     "waktu": "2026-12-03T06:10:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-05T22:44:34.747Z",
+   "diambil": "2026-12-06T03:38:30.265Z",
    "berita": [
     {
      "judul": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
