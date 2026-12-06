@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-06T03:38:30.265Z",
+ "diperbarui": "2026-12-06T12:46:37.653Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-06T03:38:30.265Z",
    "berita": [
     {
@@ -77,8 +77,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-06T03:38:30.265Z",
+   "diambil": "2026-12-06T12:46:37.653Z",
    "berita": [
+    {
+     "judul": "Minggu Depan Prabowo Bentuk Badan Pengadaan Belanja Negara, Target Cegah Kebocoran Rp 400 Triliun",
+     "tautan": "http://investortrust.id/macro/124730/minggu-depan-prabowo-bentuk-badan-pengadaan-belanja-negara-target-cegah-kebocoran-rp-400-triliun",
+     "waktu": "2026-12-06T07:26:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Pemerintah Perkuat Literasi Keuangan Syariah dan Siapkan Stimulus Rp1,28 Triliun Perluas Akses Perbankan",
      "tautan": "http://investortrust.id/macro/124710/pemerintah-perkuat-literasi-keuangan-syariah-dan-siapkan-stimulus-rp1-28-triliun-perluas-akses-perbankan",
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/124476/23000-wajib-pajak-manfaatkan-pengurangan-sanksi-rp-1-4-triliun-masuk-ke-kas-negara",
      "waktu": "2026-12-03T08:30:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "UMKM dan Masyarakat Nikmati Manfaat Belanja Perpajakan Pemerintah pada 2025",
-     "tautan": "http://investortrust.id/macro/124466/umkm-dan-masyarakat-nikmati-manfaat-belanja-perpajakan-pemerintah-pada-2025",
-     "waktu": "2026-12-03T07:40:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,24 +147,42 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-06T03:38:30.265Z",
+   "diambil": "2026-12-06T12:46:37.653Z",
    "berita": [
     {
-     "judul": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T21:14:42.000Z",
+     "judul": "Business secretary warns against laws to slow AI development",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-06T11:56:35.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-05T02:34:15.000Z",
+     "judul": "Do you need a back-up bank account? Why millions of people already have one",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-06T00:57:49.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-     "tautan": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T14:59:42.000Z",
+     "judul": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-06T01:04:36.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Keep AI under human control or risk extinction, Anthropic investor warns",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-05T10:59:40.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Two British men freed after 18 years in Dubai prison",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-06T11:04:08.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Warren Buffett made billions - here's what you can learn from his approach to money",
+     "tautan": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-05T01:32:28.000Z",
      "situs": "BBC News"
     },
     {
@@ -174,21 +192,33 @@
      "situs": "BBC News"
     },
     {
-     "judul": "OECD upgrades UK growth outlook but says inflation risks remain",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T12:17:21.000Z",
+     "judul": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "tautan": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T14:59:42.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Why people see totally different social media comments",
-     "tautan": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T00:14:54.000Z",
+     "judul": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "tautan": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-05T03:44:06.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T21:14:42.000Z",
      "situs": "BBC News"
     },
     {
      "judul": "State pension and child maintenance sites back online after cyber-attack",
      "tautan": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-04T19:29:18.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "OECD upgrades UK growth outlook but says inflation risks remain",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T12:17:21.000Z",
      "situs": "BBC News"
     },
     {
@@ -207,36 +237,6 @@
      "judul": "The biggest revelations of Jensen Huang's week in Washington",
      "tautan": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-05T02:08:26.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Bitcoin hits two-year low over AI encryption fears",
-     "tautan": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T10:09:32.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Number of billionaires hits record high, banking giant says",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T01:51:56.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "tautan": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T12:41:08.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Designer Sir Paul Smith pledges estate to foundation",
-     "tautan": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T12:37:44.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Who are the winners and losers from the Scottish Budget?",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T06:26:00.000Z",
      "situs": "BBC News"
     }
    ]
