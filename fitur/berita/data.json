@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-06T21:01:29.839Z",
+ "diperbarui": "2026-12-07T02:44:05.714Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-06T21:01:29.839Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-06T21:01:29.839Z",
    "berita": [
     {
@@ -147,12 +147,36 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-06T21:01:29.839Z",
+   "diambil": "2026-12-07T02:44:05.714Z",
    "berita": [
+    {
+     "judul": "Will more budget airlines go bankrupt and ticket prices go up?",
+     "tautan": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-07T00:05:38.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Dodging rounds and ditching impulse buys – three ways to save in December",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-07T00:05:33.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Business secretary warns against laws to slow AI development",
      "tautan": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-06T14:43:37.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "The powerful figures and detail behind Man City deception - over 958 pages",
+     "tautan": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-06T18:46:09.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+     "tautan": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-07T00:28:13.000Z",
      "situs": "BBC News"
     },
     {
@@ -174,15 +198,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Wall Street to launch all-night share trading",
-     "tautan": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T13:26:00.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "Warren Buffett made billions - here's what you can learn from his approach to money",
      "tautan": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-05T01:32:28.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Wall Street to launch all-night share trading",
+     "tautan": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-04T13:26:00.000Z",
      "situs": "BBC News"
     },
     {
@@ -213,30 +237,6 @@
      "judul": "State pension and child maintenance sites back online after cyber-attack",
      "tautan": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-04T19:29:18.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "OECD upgrades UK growth outlook but says inflation risks remain",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T12:17:21.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-     "tautan": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-05T03:44:06.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Chancellor confirms £1.2bn miners' pension cash move",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T20:51:29.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
-     "tautan": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-04T00:09:49.000Z",
      "situs": "BBC News"
     }
    ]
