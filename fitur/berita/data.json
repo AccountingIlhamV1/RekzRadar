@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-10T02:00:06.557Z",
+ "diperbarui": "2026-12-10T16:37:20.863Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-10T02:00:06.557Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-10T02:00:06.557Z",
    "berita": [
     {
@@ -147,12 +147,60 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-10T02:00:06.557Z",
+   "diambil": "2026-12-10T16:37:20.863Z",
    "berita": [
     {
-     "judul": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+     "judul": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T14:17:21.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
      "tautan": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-10T01:58:02.000Z",
+     "waktu": "2026-12-10T10:10:25.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Royal Mail six-day delivery duty may need to change, regulator says",
+     "tautan": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T12:48:14.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+     "tautan": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T13:26:22.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T12:03:26.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "More teetotallers, more trade wars - the woes facing California's wine industry",
+     "tautan": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T00:00:10.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "US inflation steady at 3.7% - here's what is happening with prices",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T14:37:50.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+     "tautan": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T08:18:07.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Gatwick Airport announces £7bn investment",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-10T14:54:14.000Z",
      "situs": "BBC News"
     },
     {
@@ -168,31 +216,7 @@
      "situs": "BBC News"
     },
     {
-     "judul": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-09T19:19:54.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-09T17:45:48.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "More teetotallers, more trade wars - the woes facing California's wine industry",
-     "tautan": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-10T00:00:10.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "UK government drops JCB from event after claims it sold diggers to Russia",
-     "tautan": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-09T20:30:14.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Can $34,000 buy you a decent job in China? This family thought so",
+     "judul": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
      "tautan": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-09T23:05:22.000Z",
      "situs": "BBC News"
@@ -210,33 +234,9 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Anthropic tries to block Claude AI from being used to crack security systems",
-     "tautan": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-09T13:08:04.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Are you one of the millions who will get a £10 Christmas bonus?",
-     "tautan": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-09T00:00:11.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Ferrari boss says controversial EV was launched in wrong colour",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-09T09:57:07.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-08T18:58:15.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "L&G confirms it will lose more than 300 staff",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-09T11:17:27.000Z",
+     "judul": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-09T19:19:54.000Z",
      "situs": "BBC News"
     }
    ]
