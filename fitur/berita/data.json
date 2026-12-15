@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-14T10:06:30.118Z",
+ "diperbarui": "2026-12-15T07:50:19.556Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-14T10:06:30.118Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-14T10:06:30.118Z",
    "berita": [
     {
@@ -147,12 +147,72 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-14T10:06:30.118Z",
+   "diambil": "2026-12-15T07:50:19.556Z",
    "berita": [
+    {
+     "judul": "Pay growth fails to outstrip price rises for first time in more than three years",
+     "tautan": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T07:42:31.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T00:55:35.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "UK electric vehicle sales target to be cut by government",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-14T22:02:39.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-14T23:27:58.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "US signs trade deals with Vietnam and India at G20",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T04:05:57.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Will the Nvidia scandal help rival chip makers?",
+     "tautan": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T00:03:13.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+     "tautan": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-14T17:52:09.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "BP agrees $3.6bn deal to exit North Sea after 60 years",
      "tautan": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T10:01:31.000Z",
+     "waktu": "2026-12-14T12:31:22.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Trade wars, real wars and the economics of the G20",
+     "tautan": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-14T15:44:55.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Should I ask my family to pay towards Christmas dinner?",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-14T00:01:45.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-14T12:53:07.000Z",
      "situs": "BBC News"
     },
     {
@@ -168,18 +228,6 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Should I ask my family to pay towards Christmas dinner?",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T00:01:45.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-     "tautan": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-13T00:03:30.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "Palace warning over Andrew bankers' North Korea links",
      "tautan": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-13T06:01:25.000Z",
@@ -189,54 +237,6 @@
      "judul": "Should India's bank customers be worried about their money?",
      "tautan": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-13T23:34:11.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "How to keep your parcels safe from thieves ahead of Christmas",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-13T01:30:35.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-     "tautan": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-12T11:14:55.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-     "tautan": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-11T21:49:15.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "UK economy stalls in October but overall growth robust",
-     "tautan": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-11T10:07:51.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Lego owner set to take over UK theme park giant",
-     "tautan": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-12T07:25:38.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-     "tautan": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-11T13:47:05.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "From Christmas parties to leaving dos: Should you always go to work socials?",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-11T00:01:36.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Oil price falls to lowest since August on US-Iran war peace hopes",
-     "tautan": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-11T13:53:36.000Z",
      "situs": "BBC News"
     }
    ]
