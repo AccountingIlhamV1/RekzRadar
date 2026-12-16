@@ -1,72 +1,72 @@
 {
- "diperbarui": "2026-12-15T07:50:19.556Z",
+ "diperbarui": "2026-12-16T03:21:21.369Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-14T10:06:30.118Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-16T03:21:21.369Z",
    "berita": [
     {
-     "judul": "Bidik Investor Muda, BEI Beri Apresiasi kepada 100 Galeri Investasi Sekolah",
-     "tautan": "http://investortrust.id/market/125591/bidik-investor-muda-bei-beri-apresiasi-kepada-100-galeri-investasi-sekolah",
-     "waktu": "2026-12-14T09:56:00.000Z",
+     "judul": "Rupiah Could Rebound to Rp 17,915 per Dollar in 2027 After Midyear Volatility Peak",
+     "tautan": "http://investortrust.id/market/125781/rupiah-could-rebound-to-rp-17-915-per-dollar-in-2027-after-midyear-volatility-peak",
+     "waktu": "2026-12-16T02:59:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "IHSG Ditutup Berbalik Melemah 0,46%, Sebaliknya Saham NEST dan SNLK Tetap Melesat",
-     "tautan": "http://investortrust.id/market/125578/ihsg-ditutup-berbalik-melemah-0-46-sebaliknya-saham-nest-dan-snlk-tetap-melesat",
-     "waktu": "2026-12-14T09:08:00.000Z",
+     "judul": "IHSG Dibuka Kembali di Zona Merah, Mayorita Sektor Saham Turun",
+     "tautan": "http://investortrust.id/market/125774/ihsg-dibuka-kembali-di-zona-merah-mayorita-sektor-saham-turun",
+     "waktu": "2026-12-16T02:01:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Indonesia Prepares $31 Billion Year-End Spending Surge as Nutrition Program Hits $10.6 Billion",
-     "tautan": "http://investortrust.id/market/125565/indonesia-prepares-31-billion-year-end-spending-surge-as-nutrition-program-hits-106-billion",
-     "waktu": "2026-12-14T07:49:00.000Z",
+     "judul": "Garuda-Pelita Air Siapkan Merger, Pembenahan Keuangan Jadi Prioritas",
+     "tautan": "http://investortrust.id/market/125770/garuda-pelita-air-siapkan-merger-pembenahan-keuangan-jadi-prioritas",
+     "waktu": "2026-12-16T00:18:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Prabowo Holds High-Stakes Miami Talks with U.S. CEOs and Erdoğan Amid Reported Turkish S-400 Deal",
-     "tautan": "http://investortrust.id/market/125559/prabowo-holds-high-stakes-miami-talks-with-us-ceos-and-erdoan-amid-reported-turkish-s-400-deal",
-     "waktu": "2026-12-14T06:32:00.000Z",
+     "judul": "Bitcoin Catat Pasar Bearish Terparah Sejak 2015, 60,7% Pasokan Berada di Posisi Rugi",
+     "tautan": "http://investortrust.id/market/125768/bitcoin-catat-pasar-bearish-terparah-sejak-2015-60-7-pasokan-berada-di-posisi-rugi",
+     "waktu": "2026-12-16T00:07:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Dukung Ekosistem Kendaraan Listrik, Amar Bank (AMAR) Kucurkan Rp500 Miliar ke Anak Usaha Indomobil (IMJS)",
-     "tautan": "http://investortrust.id/market/125557/dukung-ekosistem-kendaraan-listrik-amar-bank-amar-kucurkan-rp500-miliar-ke-anak-usaha-indomobil-imjs",
-     "waktu": "2026-12-14T06:26:00.000Z",
+     "judul": "Surge (WIFI) Agresif Bangun Jaringan FWA, Simak Target Harga Saham Terbarunya",
+     "tautan": "http://investortrust.id/market/125761/surge-wifi-agresif-bangun-jaringan-fwa-simak-target-harga-saham-terbarunya",
+     "waktu": "2026-12-15T23:02:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "IHSG Sesi I Ditutup Stagnan Level 5.195, Sebaliknya Saham SNLK dan BAJA Melesat",
-     "tautan": "http://investortrust.id/market/125547/ihsg-sesi-i-ditutup-stagnan-level-5195-sebaliknya-saham-snlk-dan-baja-melesat",
-     "waktu": "2026-12-14T05:04:00.000Z",
+     "judul": "IHSG Cenderung Lanjutkan Koreksi, Tiga Saham Dipimpian BMRI Layak Dilirik Hari Ini",
+     "tautan": "http://investortrust.id/market/125760/ihsg-cenderung-lanjutkan-koreksi-tiga-saham-dipimpian-bmri-layak-dilirik-hari-ini",
+     "waktu": "2026-12-15T22:44:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Bitcoin Akhiri Tren Penurunan 9 Pekan, Ini Prospek Pemulihannya",
-     "tautan": "http://investortrust.id/market/125531/bitcoin-akhiri-tren-penurunan-9-pekan-ini-prospek-pemulihannya",
-     "waktu": "2026-12-14T02:38:00.000Z",
+     "judul": "Net Sell Berlanjut Rp 99,59 Miliar, Saham BBNI dan BRPT Diobral",
+     "tautan": "http://investortrust.id/market/125731/net-sell-berlanjut-rp-99-59-miliar-saham-bbni-dan-brpt-diobral",
+     "waktu": "2026-12-15T11:14:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Bukan INCO atau AMMN, Saham ANTM Justru Jadi Jagoan Analis untuk 2027",
-     "tautan": "http://investortrust.id/market/125526/bukan-inco-atau-ammn-saham-antm-justru-jadi-jagoan-analis-untuk-2027",
-     "waktu": "2026-12-14T02:11:00.000Z",
+     "judul": "Bluebird’s Toughest Test Since 1972: How Noni Purnomo Steered the Taxi Giant Through Tech Disruption and Covid-19",
+     "tautan": "http://investortrust.id/market/125729/bluebirds-toughest-test-since-1972-how-noni-purnomo-steered-the-taxi-giant-through-tech-disruption-and-covid-19",
+     "waktu": "2026-12-15T11:06:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Tambang Ilegal Ditertibkan Prabowo, Rata-Rata Laba Bersih PT Timah Melonjak Hampir 1.000%",
-     "tautan": "http://investortrust.id/market/125527/tambang-ilegal-ditertibkan-prabowo-rata-rata-laba-bersih-pt-timah-melonjak-hampir-1000",
-     "waktu": "2026-12-14T02:10:00.000Z",
+     "judul": "Seluruh Merek Mobil Astra Cetak Kenaikan Penjualan Dua Digit, Totalnya Tembus 411.112 Unit",
+     "tautan": "http://investortrust.id/market/125726/seluruh-merek-mobil-astra-cetak-kenaikan-penjualan-dua-digit-totalnya-tembus-411112-unit",
+     "waktu": "2026-12-15T10:30:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "IHSG Dibuka Rebound ke Atas 5.200 Pagi Ini, Mayoritas Sektor Saham Naik",
-     "tautan": "http://investortrust.id/market/125525/ihsg-dibuka-rebound-ke-atas-5200-pagi-ini-mayoritas-sektor-saham-naik",
-     "waktu": "2026-12-14T02:03:00.000Z",
+     "judul": "Waskita Karya (WSKT) Bidik Suspensi Saham Dibuka Kuartal I-2027, Ini Syarat dari BEI",
+     "tautan": "http://investortrust.id/market/125710/waskita-karya-wskt-bidik-suspensi-saham-dibuka-kuartal-i-2027-ini-syarat-dari-bei",
+     "waktu": "2026-12-15T09:16:00.000Z",
      "situs": "Investortrust"
     }
    ]
@@ -75,68 +75,68 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-14T10:06:30.118Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-16T03:21:21.369Z",
    "berita": [
     {
-     "judul": "Mari Elka Sebut Indonesia Hadapi “Triple Hit”: Politik, Ekonomi, dan Iklim",
-     "tautan": "http://investortrust.id/macro/125588/mari-elka-sebut-indonesia-hadapi-triple-hit-politik-ekonomi-dan-iklim",
-     "waktu": "2026-12-14T09:49:00.000Z",
+     "judul": "Ketika Rupiah Makin Melemah, Apa yang Harus Dilakukan?",
+     "tautan": "http://investortrust.id/macro/125759/ketika-rupiah-makin-melemah-apa-yang-harus-dilakukan",
+     "waktu": "2026-12-16T00:32:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Dirjen Pajak: SPPG dan KDMP Juga Setor Pajak ke Negara",
-     "tautan": "http://investortrust.id/macro/125586/dirjen-pajak-sppg-dan-kdmp-juga-setor-pajak-ke-negara",
-     "waktu": "2026-12-14T09:44:00.000Z",
+     "judul": "Ruang Belanja Pemerintah Menyempit",
+     "tautan": "http://investortrust.id/macro/125757/ruang-belanja-pemerintah-menyempit",
+     "waktu": "2026-12-15T23:22:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Defisit APBN per November 2026 Capai 1,8% PDB, Pendapatan Negara Masih Kurang Rp 289,1 Triliun",
-     "tautan": "http://investortrust.id/macro/125583/defisit-apbn-per-november-2026-capai-1-8-pdb-pendapatan-negara-masih-kurang-rp-289-1-triliun",
-     "waktu": "2026-12-14T08:48:00.000Z",
+     "judul": "Rupiah Bisa Menguat ke Rp 17.915 per Dolar AS Tahun 2027, Ini Pendorongnya",
+     "tautan": "http://investortrust.id/macro/125762/rupiah-bisa-menguat-ke-rp-17915-per-dolar-as-tahun-2027-ini-pendorongnya",
+     "waktu": "2026-12-15T23:12:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Kuota Subsidi BBM 2026 Naik, Wacana Perubahan Harga Masih Dalam Kajian",
-     "tautan": "http://investortrust.id/macro/125567/kuota-subsidi-bbm-2026-naik-wacana-perubahan-harga-masih-dalam-kajian",
-     "waktu": "2026-12-14T07:58:00.000Z",
+     "judul": "Ekonom Danamon Sebut Ekonomi RI Bakal Dibayangi 3 Tantangan Ini pada 2027",
+     "tautan": "http://investortrust.id/macro/125753/ekonom-danamon-sebut-ekonomi-ri-bakal-dibayangi-3-tantangan-ini-pada-2027",
+     "waktu": "2026-12-15T15:43:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Menkeu: Realisasi MBG Hingga Akhir November 2026 Mencapai Rp 194,3 Triliun",
-     "tautan": "http://investortrust.id/macro/125558/menkeu-realisasi-mbg-hingga-akhir-november-2026-mencapai-rp-194-3-triliun",
-     "waktu": "2026-12-14T06:29:00.000Z",
+     "judul": "Bakom Tegaskan Belum Ada Pembahasan Kenaikan Harga BBM Tahun 2027",
+     "tautan": "http://investortrust.id/macro/125751/bakom-tegaskan-belum-ada-pembahasan-kenaikan-harga-bbm-tahun-2027",
+     "waktu": "2026-12-15T15:16:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Menkeu Tegaskan Konsep Badan Pengadaan Terpusat untuk Tekan Harga Belanja Barang Pemerintah",
-     "tautan": "http://investortrust.id/macro/125546/menkeu-tegaskan-konsep-badan-pengadaan-terpusat-untuk-tekan-harga-belanja-barang-pemerintah",
-     "waktu": "2026-12-14T04:48:00.000Z",
+     "judul": "Dukung Kualitas Ekspor, Pemerintah Implementasikan ISRM pada 1 Januari 2027",
+     "tautan": "http://investortrust.id/macro/125749/dukung-kualitas-ekspor-pemerintah-implementasikan-isrm-pada-1-januari-2027",
+     "waktu": "2026-12-15T14:43:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Pemerintah akan Belanja Besar-besaran Rp 571,5 Triliun pada Akhir Tahun 2026",
-     "tautan": "http://investortrust.id/macro/125545/pemerintah-akan-belanja-besar-besaran-rp-571-5-triliun-pada-akhir-tahun-2026",
-     "waktu": "2026-12-14T04:34:00.000Z",
+     "judul": "Bakom RI Adakan Refleksi Akhir Tahun 2026, Bahas Capaian Ekonomi Dua Tahun Pemerintahan Prabowo",
+     "tautan": "http://investortrust.id/macro/125748/bakom-ri-adakan-refleksi-akhir-tahun-2026-bahas-capaian-ekonomi-dua-tahun-pemerintahan-prabowo",
+     "waktu": "2026-12-15T12:15:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Defisit APBN per November 2026, 1,8% PDB, Pendapatan Negara Masih Kurang Rp 289,1 Triliun",
-     "tautan": "http://investortrust.id/macro/125539/defisit-apbn-per-november-2026-1-8-pdb-pendapatan-negara-masih-kurang-rp-289-1-triliun",
-     "waktu": "2026-12-14T03:34:00.000Z",
+     "judul": "Ekonomi RI Tumbuh 5,45%, Pengamat Soroti Kelas Menengah Susut Hampir 15 Juta",
+     "tautan": "http://investortrust.id/macro/125737/ekonomi-ri-tumbuh-5-45-pengamat-soroti-kelas-menengah-susut-hampir-15-juta",
+     "waktu": "2026-12-15T11:59:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Rupiah Bergerak Melemah ke Posisi Rp 18.410 Terhadap Dolar AS",
-     "tautan": "http://investortrust.id/macro/125532/rupiah-bergerak-melemah-ke-posisi-rp-18410-terhadap-dolar-as",
-     "waktu": "2026-12-14T02:55:00.000Z",
+     "judul": "Bakom Sebut Pertumbuhan Ekonomi Mulai Berdampak, 1,44 Juta Orang Terserap Kerja",
+     "tautan": "http://investortrust.id/macro/125733/bakom-sebut-pertumbuhan-ekonomi-mulai-berdampak-1-44-juta-orang-terserap-kerja",
+     "waktu": "2026-12-15T11:29:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Indonesian Military Helicopter Crashes During Bandung Training Exercise, Killing at Least Two",
-     "tautan": "http://investortrust.id/macro/125517/indonesian-military-helicopter-crashes-during-bandung-training-exercise-killing-at-least-two",
-     "waktu": "2026-12-13T15:32:00.000Z",
+     "judul": "Target Ekonomi 6% Tahun Depan, Ekonom Sebut Kredit UMKM Justru Turun",
+     "tautan": "http://investortrust.id/macro/125718/target-ekonomi-6-tahun-depan-ekonom-sebut-kredit-umkm-justru-turun",
+     "waktu": "2026-12-15T09:55:00.000Z",
      "situs": "Investortrust"
     }
    ]
@@ -147,36 +147,36 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-15T07:50:19.556Z",
+   "diambil": "2026-12-16T03:21:21.369Z",
    "berita": [
+    {
+     "judul": "Tesco plans grocery deliveries by drone",
+     "tautan": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T00:16:03.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+     "tautan": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T03:00:46.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T13:07:23.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+     "tautan": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T16:46:39.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Pay growth fails to outstrip price rises for first time in more than three years",
      "tautan": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T07:42:31.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T00:55:35.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "UK electric vehicle sales target to be cut by government",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T22:02:39.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Billionaire Warren Buffett leaves millions for longtime employees",
-     "tautan": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T23:27:58.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "US signs trade deals with Vietnam and India at G20",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T04:05:57.000Z",
+     "waktu": "2026-12-15T08:44:20.000Z",
      "situs": "BBC News"
     },
     {
@@ -186,57 +186,57 @@
      "situs": "BBC News"
     },
     {
+     "judul": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T15:14:24.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Tesla's self-driving system approved for whole of EU",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T14:06:38.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+     "tautan": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T13:46:54.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Car finance compensation scheme axed - how does it affect you?",
+     "tautan": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T14:30:22.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "UK electric vehicle sales target to be cut by government",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T13:31:51.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T15:06:25.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "First major redesign of euro banknotes revealed",
+     "tautan": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T02:21:05.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "US signs trade deals with Vietnam and India at G20",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-15T04:05:57.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
      "tautan": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-14T17:52:09.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-     "tautan": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T12:31:22.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Trade wars, real wars and the economics of the G20",
-     "tautan": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T15:44:55.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Should I ask my family to pay towards Christmas dinner?",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T00:01:45.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T12:53:07.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Anthropic boss says 'we don't know how' AI models work",
-     "tautan": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-14T04:45:19.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-13T00:27:57.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Palace warning over Andrew bankers' North Korea links",
-     "tautan": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-13T06:01:25.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Should India's bank customers be worried about their money?",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-13T23:34:11.000Z",
      "situs": "BBC News"
     }
    ]
