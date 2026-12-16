@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T14:40:57.183Z",
+ "diperbarui": "2026-12-16T22:27:21.524Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-16T14:40:57.183Z",
+   "diambil": "2026-12-16T22:27:21.524Z",
    "berita": [
     {
      "judul": "Net Sell Berlanjut Rp 356,29 Miliar, Saham BBRI hingga ANTM Diobral Pemodal Asing",
@@ -77,12 +77,18 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-16T14:40:57.183Z",
+   "diambil": "2026-12-16T22:27:21.524Z",
    "berita": [
     {
      "judul": "Gubernur BI Jelaskan Isi Pertemuan dengan Sufmi Dasco Ahmad, Menkeu, dan Danantara di DPR",
      "tautan": "http://investortrust.id/macro/125857/gubernur-bi-jelaskan-isi-pertemuan-dengan-sufmi-dasco-ahmad-menkeu-dan-danantara-di-dpr",
      "waktu": "2026-12-16T13:45:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "BI Kembali Naikkan Suku Bunga Jadi 6,25%",
+     "tautan": "http://investortrust.id/macro/125870/bi-kembali-naikkan-suku-bunga-jadi-6-25",
+     "waktu": "2026-12-16T12:45:00.000Z",
      "situs": "Investortrust"
     },
     {
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/125803/ekonomi-17-kabupaten-tumbuh-di-atas-8-ukuran-pertumbuhan-jangan-hanya-jakarta",
      "waktu": "2026-12-16T06:10:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Ketika Rupiah Makin Melemah, Apa yang Harus Dilakukan?",
-     "tautan": "http://investortrust.id/macro/125759/ketika-rupiah-makin-melemah-apa-yang-harus-dilakukan",
-     "waktu": "2026-12-16T00:32:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,8 +147,14 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-16T14:40:57.183Z",
+   "diambil": "2026-12-16T22:27:21.524Z",
    "berita": [
+    {
+     "judul": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+     "tautan": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T21:48:51.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
      "tautan": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -162,21 +168,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Travelodge criticised for ending bookings for rough sleepers",
-     "tautan": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T14:12:01.000Z",
+     "judul": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "tautan": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T21:15:58.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T12:01:59.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Government to propose £150 fee on all households to fund BBC",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T09:09:25.000Z",
+     "judul": "New BBC licence fee plan for every household set out by culture secretary",
+     "tautan": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T21:27:42.000Z",
      "situs": "BBC News"
     },
     {
@@ -186,9 +186,33 @@
      "situs": "BBC News"
     },
     {
+     "judul": "Travelodge criticised for ending bookings for rough sleepers",
+     "tautan": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T14:12:01.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Two arrested in fraud investigation at Evri",
+     "tautan": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T16:53:13.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "tautan": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T19:05:16.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
      "tautan": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-16T14:30:12.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T12:01:59.000Z",
      "situs": "BBC News"
     },
     {
@@ -213,30 +237,6 @@
      "judul": "Sainsbury's hit by data breach as spate of cyber incidents continues",
      "tautan": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-15T13:07:23.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-     "tautan": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T16:46:39.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Pay growth fails to outstrip price rises for first time in more than three years",
-     "tautan": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T08:44:20.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T15:14:24.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Tesla's self-driving system approved for whole of EU",
-     "tautan": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T14:06:38.000Z",
      "situs": "BBC News"
     }
    ]
