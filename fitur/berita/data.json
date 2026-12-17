@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T20:12:56.395Z",
+ "diperbarui": "2026-12-17T23:44:01.204Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,26 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-17T20:12:56.395Z",
+   "diambil": "2026-12-17T23:44:01.204Z",
    "berita": [
+    {
+     "judul": "Merdeka Gold (EMAS) Gelontorkan Rp1,71 Triliun Bangun Fasilitas Pengolahan Emas Pani",
+     "tautan": "http://investortrust.id/market/125994/merdeka-gold-emas-gelontorkan-rp1-71-triliun-bangun-fasilitas-pengolahan-emas-pani",
+     "waktu": "2026-12-17T23:13:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Acset (ACST) Alihkan Piutang Rp 1,23 Triliun ke United Tractors (UNTR), Tujuan Ini Diungkap",
+     "tautan": "http://investortrust.id/market/125993/acset-acst-alihkan-piutang-rp-1-23-triliun-ke-united-tractors-untr-tujuan-ini-diungkap",
+     "waktu": "2026-12-17T23:07:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IHSG Diprediksi Lanjut Tertekan, Tiga Saham Dipimpi ASLI Layak Dilirik",
+     "tautan": "http://investortrust.id/market/125992/ihsg-diprediksi-lanjut-tertekan-tiga-saham-dipimpi-asli-layak-dilirik",
+     "waktu": "2026-12-17T22:51:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Ancaman Siber hingga Tekanan Pasar, Ini Proyeksi INDODAX untuk Kripto 2027",
      "tautan": "http://investortrust.id/market/125970/ancaman-siber-hingga-tekanan-pasar-ini-proyeksi-indodax-untuk-kripto-2027",
@@ -50,24 +68,6 @@
      "tautan": "http://investortrust.id/market/125960/telkom-tlkm-buka-suara-soal-investigasi-sec-perkuat-pengendalian-internal-dan-tata-kelola",
      "waktu": "2026-12-17T10:56:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "GTS Internasional Earmarks Up to $150 Million for 2027 Fleet and FSRU Expansion",
-     "tautan": "http://investortrust.id/market/125955/gts-internasional-earmarks-up-to-150-million-for-2027-fleet-and-fsru-expansion",
-     "waktu": "2026-12-17T10:28:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "IHSG Kembali Melemah 0,29% Disertai Penurunan Nilai Transaksi, Sebaliknya Saham FILM dan RLCO Perkasa",
-     "tautan": "http://investortrust.id/market/125940/ihsg-kembali-melemah-0-29-disertai-penurunan-nilai-transaksi-sebaliknya-saham-film-dan-rlco-perkasa",
-     "waktu": "2026-12-17T09:07:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Oil, Hawkish Fed, and Domestic Politics Cloud Indonesia’s 2027 Outlook as Inflation Risks Ripple to Tech",
-     "tautan": "http://investortrust.id/market/125939/oil-hawkish-fed-and-domestic-politics-cloud-indonesias-2027-outlook-as-inflation-risks-ripple-to-tech",
-     "waktu": "2026-12-17T09:00:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-17T20:12:56.395Z",
+   "diambil": "2026-12-17T23:44:01.204Z",
    "berita": [
     {
      "judul": "DJP akan Gelar Audit Bersama untuk Awasi Sektor Sumber Daya Alam",
@@ -147,8 +147,20 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-17T20:12:56.395Z",
+   "diambil": "2026-12-17T23:44:01.204Z",
    "berita": [
+    {
+     "judul": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+     "tautan": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T20:47:12.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T17:26:57.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Interest rates held at 4% in knife-edge vote but February rise possible",
      "tautan": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -156,15 +168,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-     "tautan": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T14:04:59.000Z",
+     "judul": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "tautan": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T23:22:33.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "tautan": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T19:29:17.000Z",
+     "judul": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T14:04:59.000Z",
      "situs": "BBC News"
     },
     {
@@ -192,12 +204,6 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-     "tautan": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T00:18:13.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "A company has been hacked and my data has been stolen - what should I do?",
      "tautan": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-17T10:07:16.000Z",
@@ -216,6 +222,12 @@
      "situs": "BBC News"
     },
     {
+     "judul": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "tautan": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T00:18:13.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
      "tautan": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-17T03:28:01.000Z",
@@ -225,18 +237,6 @@
      "judul": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
      "tautan": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-16T21:15:58.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-     "tautan": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T09:11:30.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "New BBC £150 licence fee plan for every household set out by culture secretary",
-     "tautan": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T21:27:42.000Z",
      "situs": "BBC News"
     }
    ]
