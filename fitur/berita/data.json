@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T22:27:21.524Z",
+ "diperbarui": "2026-12-17T02:39:55.637Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,50 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-16T22:27:21.524Z",
+   "diambil": "2026-12-17T02:39:55.637Z",
    "berita": [
+    {
+     "judul": "Laba Tumbuh dan Arus Kas Menguat, Ini Prospek Saham PGN (PGAS)",
+     "tautan": "http://investortrust.id/market/125888/laba-tumbuh-dan-arus-kas-menguat-ini-prospek-saham-pgn-pgas",
+     "waktu": "2026-12-17T02:06:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IHSG BEI Dibuka Rebound 0,25%, Mayorita Sektor Saham di Zona Hijau",
+     "tautan": "http://investortrust.id/market/125887/ihsg-bei-dibuka-rebound-0-25-mayorita-sektor-saham-di-zona-hijau",
+     "waktu": "2026-12-17T02:01:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Reliance Sekuritas Jagokan 4 Saham Hari Ini, Ada ENRG hingga DEWA",
+     "tautan": "http://investortrust.id/market/125886/reliance-sekuritas-jagokan-4-saham-hari-ini-ada-enrg-hingga-dewa",
+     "waktu": "2026-12-17T01:51:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "BEI Unsuspensi Saham Moratelindo (MORA), Penurunan Bakal Berlanjut?",
+     "tautan": "http://investortrust.id/market/125881/bei-unsuspensi-transaksi-saham-moratelindo-mora-penurunan-bakal-berlanjut",
+     "waktu": "2026-12-17T00:54:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Petrosea (PTRO) Gelar Rights Issue 168,1 Juta Saham, Pengendali Siap Beli",
+     "tautan": "http://investortrust.id/market/125879/petrosea-ptro-gelar-rights-issue-168-1-juta-saham-pengendali-siap-beli",
+     "waktu": "2026-12-16T23:57:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Akhirnya DSN MUI Setujui Fatwa Kripto Syariah, Bitcoin Masih Dikaji",
+     "tautan": "http://investortrust.id/market/125876/akhirnya-dsn-mui-setujui-fatwa-kripto-syariah-bitcoin-masih-dikaji",
+     "waktu": "2026-12-16T23:46:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IHSG Masih Cenderung Tertekan Hari Ini, Tiga Saham Dipimpin MINA Layak Dicermati",
+     "tautan": "http://investortrust.id/market/125875/ihsg-masih-cenderung-tertekan-hari-ini-tiga-saham-dipimpin-mina-layak-dicermati",
+     "waktu": "2026-12-16T23:43:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Net Sell Berlanjut Rp 356,29 Miliar, Saham BBRI hingga ANTM Diobral Pemodal Asing",
      "tautan": "http://investortrust.id/market/125850/net-sell-berlanjut-rp-356-29-miliar-saham-bbri-hingga-antm-diobral-pemodal-asing",
@@ -26,48 +68,6 @@
      "tautan": "http://investortrust.id/market/125836/ihsg-ditutup-jatuh-0-87-ke-5057-seluruh-sektor-saham-di-zona-merah",
      "waktu": "2026-12-16T09:14:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Obligasi Jadi Primadona Investasi Semester II-2027",
-     "tautan": "http://investortrust.id/market/125835/obligasi-jadi-primadona-investasi-semester-ii-2027",
-     "waktu": "2026-12-16T08:56:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Upbit Indonesia Sebut Regulasi dan Keamanan Siber Jadi Penentu Pasar Kripto 2027",
-     "tautan": "http://investortrust.id/market/125833/upbit-indonesia-sebut-regulasi-dan-keamanan-siber-jadi-penentu-pasar-kripto-2027",
-     "waktu": "2026-12-16T08:41:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Anabatic Technologies (ATIC) Lunasi Obligasi Konversi, Siapkan Capex Rp 500 Miliar",
-     "tautan": "http://investortrust.id/market/125830/anabatic-technologies-atic-lunasi-obligasi-konversi-siapkan-capex-rp-500-miliar",
-     "waktu": "2026-12-16T08:23:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "OJK Bongkar Manipulasi Saham LUCY, RONY, dan POLL, Pelaku Wajib Kembalikan Rp1,16 Miliar",
-     "tautan": "http://investortrust.id/market/125813/ojk-bongkar-manipulasi-saham-lucy-rony-dan-poll-pelaku-wajib-kembalikan-rp1-16-miliar",
-     "waktu": "2026-12-16T06:37:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Indonesia Stock Exchange Holds Off on 2027 Stock Price Limits Pending OJK Review",
-     "tautan": "http://investortrust.id/market/125812/indonesia-stock-exchange-holds-off-on-2027-stock-price-limits-pending-ojk-review",
-     "waktu": "2026-12-16T06:36:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Raih Investasi Jumbo dari Investor Timur Tengah, Wira Global (WGSH) Siapkan Ekspansi hingga Rights Issue pada 2027",
-     "tautan": "http://investortrust.id/market/125799/raih-investasi-jumbo-dari-investor-timur-tengah-wira-global-wgsh-siapkan-ekspansi-hingga-rights-issue-pada-2027",
-     "waktu": "2026-12-16T05:18:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "IHSG Sesi I Lanjut Jatuh 0,51%, Mayoritas Sektor Saham Berguguran",
-     "tautan": "http://investortrust.id/market/125798/ihsg-sesi-i-lanjut-jatuh-0-51-mayoritas-sektor-saham-berguguran",
-     "waktu": "2026-12-16T05:14:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-16T22:27:21.524Z",
+   "diambil": "2026-12-17T02:39:55.637Z",
    "berita": [
     {
      "judul": "Gubernur BI Jelaskan Isi Pertemuan dengan Sufmi Dasco Ahmad, Menkeu, dan Danantara di DPR",
@@ -147,24 +147,30 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-16T22:27:21.524Z",
+   "diambil": "2026-12-17T02:39:55.637Z",
    "berita": [
     {
-     "judul": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+     "judul": "Interest rate vote on knife-edge ahead of decision",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T00:07:29.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T22:31:12.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+     "tautan": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T00:10:30.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
      "tautan": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T21:48:51.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-     "tautan": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T09:11:30.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "What is happening to UK prices?",
-     "tautan": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T12:28:25.000Z",
+     "waktu": "2026-12-17T00:18:13.000Z",
      "situs": "BBC News"
     },
     {
@@ -174,15 +180,21 @@
      "situs": "BBC News"
     },
     {
+     "judul": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+     "tautan": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T09:11:30.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "New BBC licence fee plan for every household set out by culture secretary",
      "tautan": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-16T21:27:42.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Will the Nvidia scandal help rival chip makers?",
-     "tautan": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T00:03:13.000Z",
+     "judul": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "tautan": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T01:19:32.000Z",
      "situs": "BBC News"
     },
     {
@@ -192,21 +204,21 @@
      "situs": "BBC News"
     },
     {
+     "judul": "What is happening to UK prices?",
+     "tautan": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-16T12:28:25.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Two arrested in fraud investigation at Evri",
      "tautan": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-16T16:53:13.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-     "tautan": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T19:05:16.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
      "tautan": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T14:30:12.000Z",
+     "waktu": "2026-12-17T02:23:09.000Z",
      "situs": "BBC News"
     },
     {
@@ -225,18 +237,6 @@
      "judul": "Tesco plans grocery deliveries by drone",
      "tautan": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-16T07:44:32.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-     "tautan": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T03:00:46.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-15T13:07:23.000Z",
      "situs": "BBC News"
     }
    ]
