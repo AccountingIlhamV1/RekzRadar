@@ -1,14 +1,26 @@
 {
- "diperbarui": "2026-12-18T20:24:40.178Z",
+ "diperbarui": "2026-12-18T23:47:29.114Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-18T15:59:56.488Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-18T23:47:29.114Z",
    "berita": [
+    {
+     "judul": "10 Saham Ini Cuan Besar Sepekan, FILM Meroket 64%, RATU Melonjak 53%",
+     "tautan": "http://investortrust.id/market/126110/10-saham-ini-cuan-besar-sepekan-film-meroket-64-ratu-melonjak-53",
+     "waktu": "2026-12-18T23:33:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Rebound 2,57% Tak Mampu Selamatkan IHSG Pekan Ini, Asing Masih Kabur Rp1,35 Triliun",
+     "tautan": "http://investortrust.id/market/126108/rebound-2-57-tak-mampu-selamatkan-ihsg-pekan-ini-asing-masih-kabur-rp1-35-triliun",
+     "waktu": "2026-12-18T23:23:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Henan Sekuritas Perkuat Portofolio IPO",
      "tautan": "http://investortrust.id/market/126092/henan-sekuritas-perkuat-portofolio-ipo",
@@ -56,18 +68,6 @@
      "tautan": "http://investortrust.id/market/126055/ihsg-sesi-i-rebound-2-1-usai-anjlok-empat-hari-analis-ungkap-3-pendorong-penguatan",
      "waktu": "2026-12-18T06:38:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Yield SBN 10 Tahun Tembus 8,13%, PEFINDO Wanti-wanti Tekanan Berlanjut hingga 2027",
-     "tautan": "http://investortrust.id/market/126054/yield-sbn-10-tahun-tembus-8-13-pefindo-wanti-wanti-tekanan-berlanjut-hingga-2027",
-     "waktu": "2026-12-18T06:27:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Hadapi Suku Bunga Tinggi di 2027, Korporasi Rating Atas Andalkan Obligasi Tenor Pendek dan Kombinasi Pendanaan",
-     "tautan": "http://investortrust.id/market/126050/hadapi-suku-bunga-tinggi-di-2027-korporasi-rating-atas-andalkan-obligasi-tenor-pendek-dan-kombinasi-pendanaan",
-     "waktu": "2026-12-18T06:15:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -75,9 +75,9 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-18T15:59:56.488Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-18T23:47:29.114Z",
    "berita": [
     {
      "judul": "Pemerintah Optimistis Capai Pertumbuhan Ekonomi 6% pada 2027 dengan Sinergi Lintas Sektor",
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-18T20:24:40.178Z",
+   "diambil": "2026-12-18T23:47:29.114Z",
    "berita": [
     {
      "judul": "Cartel of building firms overcharged for schools and hospitals, regulator says",
