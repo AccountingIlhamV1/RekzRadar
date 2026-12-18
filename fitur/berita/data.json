@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-17T23:44:01.204Z",
+ "diperbarui": "2026-12-18T03:21:52.056Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-17T23:44:01.204Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-17T23:44:01.204Z",
    "berita": [
     {
@@ -147,8 +147,14 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-17T23:44:01.204Z",
+   "diambil": "2026-12-18T03:21:52.056Z",
    "berita": [
+    {
+     "judul": "Why some cyclists run red lights - and what could stop them",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-18T00:01:55.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
      "tautan": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
@@ -159,6 +165,12 @@
      "judul": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
      "tautan": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-17T17:26:57.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Crypto thefts soar past $9bn to new high, researchers say",
+     "tautan": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-18T02:13:28.000Z",
      "situs": "BBC News"
     },
     {
@@ -174,15 +186,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-     "tautan": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T14:04:59.000Z",
+     "judul": "Amazon versus Walmart – the race for faster delivery",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-18T00:02:50.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-     "tautan": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T12:02:26.000Z",
+     "judul": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T14:04:59.000Z",
      "situs": "BBC News"
     },
     {
@@ -195,6 +207,12 @@
      "judul": "What's happening to UK interest rates and what does it mean for mortgages?",
      "tautan": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-17T13:43:08.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+     "tautan": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-17T12:02:26.000Z",
      "situs": "BBC News"
     },
     {
@@ -219,24 +237,6 @@
      "judul": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
      "tautan": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-17T06:22:05.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-     "tautan": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T00:18:13.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-     "tautan": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T03:28:01.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-     "tautan": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-16T21:15:58.000Z",
      "situs": "BBC News"
     }
    ]
