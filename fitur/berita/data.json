@@ -1,14 +1,56 @@
 {
- "diperbarui": "2026-12-19T03:15:52.886Z",
+ "diperbarui": "2026-12-19T09:29:41.124Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-18T23:47:29.114Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-19T09:29:41.124Z",
    "berita": [
+    {
+     "judul": "Indonesian Businesses Push for January 2027 Launch of EU Trade Pact as Technical Readiness Takes Center Stage",
+     "tautan": "http://investortrust.id/market/126138/indonesian-businesses-push-for-january-2027-launch-of-eu-trade-pact-as-technical-readiness-takes-center-stage",
+     "waktu": "2026-12-19T06:20:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Bitcoin Menguat 5%, Sentimen Pasar Masih di Zona Ketakutan Ekstrem",
+     "tautan": "http://investortrust.id/market/126130/bitcoin-menguat-5-sentimen-pasar-masih-di-zona-ketakutan-ekstrem",
+     "waktu": "2026-12-19T03:39:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Pendapatan VKTR Melonjak 49% Jadi Rp1,06 Triliun, Penjualan Kendaraan Listrik Melesat 91%",
+     "tautan": "http://investortrust.id/market/126132/pendapatan-vktr-melonjak-49-jadi-rp1-06-triliun-penjualan-kendaraan-listrik-melesat-91",
+     "waktu": "2026-12-19T03:38:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Indonesia Keeps Door Open to 2027 Fuel Hikes, Pivots to Competitive Crude Buying",
+     "tautan": "http://investortrust.id/market/126121/indonesia-keeps-door-open-to-2027-fuel-hikes-pivots-to-competitive-crude-buying",
+     "waktu": "2026-12-19T01:42:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Astra-Affiliated Arkora Hydro Plans 450 Million-Share Rights Issue to Fuel Renewable Expansion",
+     "tautan": "http://investortrust.id/market/126119/astra-affiliated-arkora-hydro-plans-450-million-share-rights-issue-to-fuel-renewable-expansion",
+     "waktu": "2026-12-19T01:36:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IDX Halts Trading at Pandu Sjahrir-Linked Supra Sekuritas Amid Manipulation Probe",
+     "tautan": "http://investortrust.id/market/126118/idx-halts-trading-at-pandu-sjahrir-linked-supra-sekuritas-amid-manipulation-probe",
+     "waktu": "2026-12-19T01:22:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Ajaib Sekuritas Kena Sanksi dari BEI, Ini Penyebabnya",
+     "tautan": "http://investortrust.id/market/126114/ajaib-sekuritas-kena-sanksi-dari-bei-ini-penyebabnya",
+     "waktu": "2026-12-18T23:49:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "10 Saham Ini Cuan Besar Sepekan, FILM Meroket 64%, RATU Melonjak 53%",
      "tautan": "http://investortrust.id/market/126110/10-saham-ini-cuan-besar-sepekan-film-meroket-64-ratu-melonjak-53",
@@ -26,48 +68,6 @@
      "tautan": "http://investortrust.id/market/126092/henan-sekuritas-perkuat-portofolio-ipo",
      "waktu": "2026-12-18T11:48:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Wahana Interfood (COCO) Siapkan Investasi Rp 1,15 Triliun di Metaside Global, Ini 6 Target Besarnya",
-     "tautan": "http://investortrust.id/market/126091/wahana-interfood-coco-siapkan-investasi-rp-1-15-triliun-di-metaside-global-ini-6-target-besarnya",
-     "waktu": "2026-12-18T11:39:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Net Sell Berlanjut Rp 315,22 Miliar, Saham BREN hingga BRMS Diobral",
-     "tautan": "http://investortrust.id/market/126090/net-sell-berlanjut-rp-315-22-miliar-saham-bren-hingga-brms-diobral",
-     "waktu": "2026-12-18T11:26:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "BUMA (DOID) Perpanjang Kontrak Tambang di Australia Senilai AU$ 107 Juta hingga 2028",
-     "tautan": "http://investortrust.id/market/126075/buma-doid-perpanjang-kontrak-tambang-di-australia-senilai-au-107-juta-hingga-2028",
-     "waktu": "2026-12-18T09:22:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "IHSG Ditutup Rebound Signifikan 2,57% Jelang Akhir Pekan, Saham Big Bank Dipimpin BBCA dan BBRI",
-     "tautan": "http://investortrust.id/market/126073/ihsg-ditutup-rebound-signifikan-2-57-jelang-akhir-pekan-saham-big-bank-dipimpin-bbca-dan-bbri",
-     "waktu": "2026-12-18T09:12:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "BEI Akhirnya Bekukan Aktivitas Perdagangan Supra Sekuritas Mulai Hari Ini, Ini Penyebabnya",
-     "tautan": "http://investortrust.id/market/126065/bei-akhirnya-bekukan-aktivitas-perdagangan-supra-sekuritas-mulai-hari-ini-ini-penyebabnya",
-     "waktu": "2026-12-18T08:19:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Arkora (ARKO) Rancang Rights Issue 450 Juta Saham, Ini Rencana Penggunaan Dananya",
-     "tautan": "http://investortrust.id/market/126063/arkora-arko-rancang-rights-issue-450-juta-saham-ini-rencana-penggunaan-dananya",
-     "waktu": "2026-12-18T07:49:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "IHSG Sesi I Rebound 2,1% Usai Anjlok Empat Hari, Analis Ungkap 3 Pendorong Penguatan",
-     "tautan": "http://investortrust.id/market/126055/ihsg-sesi-i-rebound-2-1-usai-anjlok-empat-hari-analis-ungkap-3-pendorong-penguatan",
-     "waktu": "2026-12-18T06:38:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -75,10 +75,16 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-18T23:47:29.114Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-19T09:29:41.124Z",
    "berita": [
+    {
+     "judul": "Pemerintah Tahu Ekonomi Tumbuh, Belum Tentu Tahu Mengapa",
+     "tautan": "http://investortrust.id/macro/126116/pemerintah-tahu-ekonomi-tumbuh-belum-tentu-tahu-mengapa",
+     "waktu": "2026-12-19T01:02:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Pemerintah Optimistis Capai Pertumbuhan Ekonomi 6% pada 2027 dengan Sinergi Lintas Sektor",
      "tautan": "http://investortrust.id/macro/126099/pemerintah-optimistis-capai-pertumbuhan-ekonomi-6-pada-2027-dengan-sinergi-lintas-sektor",
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/125935/kelas-menengah-atas-topang-penerimaan-pph",
      "waktu": "2026-12-17T08:01:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Realisasi Penerimaan Pajak 91% dari Target",
-     "tautan": "http://investortrust.id/macro/125912/realisasi-penerimaan-pajak-91-dari-target",
-     "waktu": "2026-12-17T05:57:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-19T03:15:52.886Z",
+   "diambil": "2026-12-19T09:29:41.124Z",
    "berita": [
     {
      "judul": "Cartel of building firms overcharged for schools and hospitals, regulator says",
