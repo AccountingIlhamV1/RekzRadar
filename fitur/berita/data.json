@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T09:29:41.124Z",
+ "diperbarui": "2026-12-19T15:06:55.408Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-19T09:29:41.124Z",
+   "diambil": "2026-12-19T15:06:55.408Z",
    "berita": [
     {
      "judul": "Indonesian Businesses Push for January 2027 Launch of EU Trade Pact as Technical Readiness Takes Center Stage",
@@ -77,8 +77,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-19T09:29:41.124Z",
+   "diambil": "2026-12-19T15:06:55.408Z",
    "berita": [
+    {
+     "judul": "BI-Rate Sudah Naik 150 Bps, Kenapa Rupiah Masih Melemah?",
+     "tautan": "http://investortrust.id/macro/126154/bi-rate-sudah-naik-150-bps-kenapa-rupiah-masih-melemah",
+     "waktu": "2026-12-19T13:41:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Pemerintah Tahu Ekonomi Tumbuh, Belum Tentu Tahu Mengapa",
      "tautan": "http://investortrust.id/macro/126116/pemerintah-tahu-ekonomi-tumbuh-belum-tentu-tahu-mengapa",
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/125942/orang-kaya-jadi-mesin-pajak-ri-7-73-wajib-pajak-kuasai-88-74-setoran-pph",
      "waktu": "2026-12-17T09:16:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Kelas Menengah Atas Topang Penerimaan PPh",
-     "tautan": "http://investortrust.id/macro/125935/kelas-menengah-atas-topang-penerimaan-pph",
-     "waktu": "2026-12-17T08:01:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-19T09:29:41.124Z",
+   "diambil": "2026-12-19T15:06:55.408Z",
    "berita": [
     {
      "judul": "Cartel of building firms overcharged for schools and hospitals, regulator says",
