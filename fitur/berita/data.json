@@ -1,14 +1,38 @@
 {
- "diperbarui": "2026-12-20T06:46:32.561Z",
+ "diperbarui": "2026-12-20T12:58:31.810Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-20T01:14:27.856Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-20T12:58:31.810Z",
    "berita": [
+    {
+     "judul": "Governor Pramono Anung and Weather Agency Warn Jakarta of Extreme Rain After Flooding Disrupts Transit",
+     "tautan": "http://investortrust.id/market/126198/governor-pramono-anung-and-weather-agency-warn-jakarta-of-extreme-rain-after-flooding-disrupts-transit",
+     "waktu": "2026-12-20T12:08:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Indonesia Cracks Down on TikTok Chinese-Goods Livestreams While Unveiling Rp 4.28 Trillion MSME Stimulus",
+     "tautan": "http://investortrust.id/market/126177/indonesia-cracks-down-on-tiktok-chinese-goods-livestreams-while-unveiling-rp-428-trillion-msme-stimulus",
+     "waktu": "2026-12-20T05:25:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Disanksi BEI, Ajaib Sekuritas Janji Perkuat Pengendalian Internal",
+     "tautan": "http://investortrust.id/market/126172/disanksi-bei-ajaib-sekuritas-janji-perkuat-pengendalian-internal",
+     "waktu": "2026-12-20T03:55:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Ketakutan Ekstrem Bayangi Bitcoin, Ini Indikator Pemulihan yang Perlu Dicermati",
+     "tautan": "http://investortrust.id/market/126169/ketakutan-ekstrem-bayangi-bitcoin-ini-indikator-pemulihan-yang-perlu-dicermati",
+     "waktu": "2026-12-20T02:22:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Berburu Dividen Big Bank, BBCA, BMRI, BBRI atau BBNI Paling Menggiurkan?",
      "tautan": "http://investortrust.id/market/126163/berburu-dividen-big-bank-bbca-bmri-bbri-atau-bbni-paling-menggiurkan",
@@ -44,30 +68,6 @@
      "tautan": "http://investortrust.id/market/126119/astra-affiliated-arkora-hydro-plans-450-million-share-rights-issue-to-fuel-renewable-expansion",
      "waktu": "2026-12-19T01:36:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "IDX Halts Trading at Pandu Sjahrir-Linked Supra Sekuritas Amid Manipulation Probe",
-     "tautan": "http://investortrust.id/market/126118/idx-halts-trading-at-pandu-sjahrir-linked-supra-sekuritas-amid-manipulation-probe",
-     "waktu": "2026-12-19T01:22:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Ajaib Sekuritas Kena Sanksi dari BEI, Ini Penyebabnya",
-     "tautan": "http://investortrust.id/market/126114/ajaib-sekuritas-kena-sanksi-dari-bei-ini-penyebabnya",
-     "waktu": "2026-12-18T23:49:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "10 Saham Ini Cuan Besar Sepekan, FILM Meroket 64%, RATU Melonjak 53%",
-     "tautan": "http://investortrust.id/market/126110/10-saham-ini-cuan-besar-sepekan-film-meroket-64-ratu-melonjak-53",
-     "waktu": "2026-12-18T23:33:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Rebound 2,57% Tak Mampu Selamatkan IHSG Pekan Ini, Asing Masih Kabur Rp1,35 Triliun",
-     "tautan": "http://investortrust.id/market/126108/rebound-2-57-tak-mampu-selamatkan-ihsg-pekan-ini-asing-masih-kabur-rp1-35-triliun",
-     "waktu": "2026-12-18T23:23:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -75,10 +75,28 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-20T01:14:27.856Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-20T12:58:31.810Z",
    "berita": [
+    {
+     "judul": "2027 Jadi Tahun Penentu Ekonomi Indonesia",
+     "tautan": "http://investortrust.id/macro/126179/2027-jadi-tahun-penentu-ekonomi-indonesia",
+     "waktu": "2026-12-20T06:03:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Businesses Hesitate to Share Data With BPS Over Tax Scrutiny Concerns",
+     "tautan": "http://investortrust.id/macro/126176/businesses-hesitate-to-share-data-with-bps-over-tax-scrutiny-concerns",
+     "waktu": "2026-12-20T05:18:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Prabowo Subianto Secures Nearly $95 Billion in Investment Commitments From APEC and G20 Trips",
+     "tautan": "http://investortrust.id/macro/126175/prabowo-subianto-secures-nearly-95-billion-in-investment-commitments-from-apec-and-g20-trips",
+     "waktu": "2026-12-20T05:15:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "BI-Rate Sudah Naik 150 Bps, Kenapa Rupiah Masih Melemah?",
      "tautan": "http://investortrust.id/macro/126154/bi-rate-sudah-naik-150-bps-kenapa-rupiah-masih-melemah",
@@ -120,24 +138,6 @@
      "tautan": "http://investortrust.id/macro/125973/djp-akan-gelar-audit-bersama-untuk-awasi-sektor-sumber-daya-alam",
      "waktu": "2026-12-17T12:05:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Desember, Pemerintah Cairkan Restitusi Pajak Rp 33,08 Triliun",
-     "tautan": "http://investortrust.id/macro/125948/desember-pemerintah-cairkan-restitusi-pajak-rp-33-08-triliun",
-     "waktu": "2026-12-17T10:01:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "BI Rate Saat Ini Berbeda dengan BI Rate Dulu",
-     "tautan": "http://investortrust.id/macro/125950/bi-rate-saat-ini-berbeda-dengan-bi-rate-dulu",
-     "waktu": "2026-12-17T09:47:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Orang Kaya Jadi Mesin Pajak RI, 7,73% Wajib Pajak Kuasai 88,74% Setoran PPh",
-     "tautan": "http://investortrust.id/macro/125942/orang-kaya-jadi-mesin-pajak-ri-7-73-wajib-pajak-kuasai-88-74-setoran-pph",
-     "waktu": "2026-12-17T09:16:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,8 +147,20 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T06:46:32.561Z",
+   "diambil": "2026-12-20T12:58:31.810Z",
    "berita": [
+    {
+     "judul": "I asked an AI bot to make my phone calls. Here's what happened",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-20T00:40:33.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Iran bans sale of GTA 6 over violence and nudity",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-20T09:37:08.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Cartel of building firms overcharged for schools and hospitals, regulator says",
      "tautan": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
@@ -168,6 +180,12 @@
      "situs": "BBC News"
     },
     {
+     "judul": "Amazon versus Walmart – the race for faster delivery",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-18T00:02:50.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "We have never seen this many cyber-attacks. This is why they're happening",
      "tautan": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-18T16:25:48.000Z",
@@ -177,12 +195,6 @@
      "judul": "Japan lifts interest rate again, ending the year with most hikes since 1989",
      "tautan": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-18T08:12:12.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Amazon versus Walmart – the race for faster delivery",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-18T00:02:50.000Z",
      "situs": "BBC News"
     },
     {
@@ -225,18 +237,6 @@
      "judul": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
      "tautan": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-17T14:04:59.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T14:03:48.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-     "tautan": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-17T20:47:12.000Z",
      "situs": "BBC News"
     }
    ]
