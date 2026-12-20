@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T17:37:03.061Z",
+ "diperbarui": "2026-12-20T20:56:32.555Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T17:37:03.061Z",
+   "diambil": "2026-12-20T20:56:32.555Z",
    "berita": [
     {
      "judul": "Indonesian Equities Face Deepest Year-End Liquidity Drought Since 2008 as IDX Scrambles to Revive Trading",
@@ -77,8 +77,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T17:37:03.061Z",
+   "diambil": "2026-12-20T20:56:32.555Z",
    "berita": [
+    {
+     "judul": "Menghadapi Perfect Storm 2027",
+     "tautan": "http://investortrust.id/macro/126210/menghadapi-perfect-storm-2027",
+     "waktu": "2026-12-20T15:43:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "2027 Jadi Tahun Penentu Ekonomi Indonesia",
      "tautan": "http://investortrust.id/macro/126179/2027-jadi-tahun-penentu-ekonomi-indonesia",
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/126081/bahlil-belum-bisa-pastikan-harga-bbm-2027-pemerintah-hitung-dampak-lonjakan-harga-minyak",
      "waktu": "2026-12-18T10:00:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "DJP akan Gelar Audit Bersama untuk Awasi Sektor Sumber Daya Alam",
-     "tautan": "http://investortrust.id/macro/125973/djp-akan-gelar-audit-bersama-untuk-awasi-sektor-sumber-daya-alam",
-     "waktu": "2026-12-17T12:05:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T17:37:03.061Z",
+   "diambil": "2026-12-20T20:56:32.555Z",
    "berita": [
     {
      "judul": "I asked an AI bot to make my phone calls. Here's what happened",
