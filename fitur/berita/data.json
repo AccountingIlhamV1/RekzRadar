@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-20T01:14:27.856Z",
+ "diperbarui": "2026-12-20T06:46:32.561Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-20T01:14:27.856Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-20T01:14:27.856Z",
    "berita": [
     {
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T01:14:27.856Z",
+   "diambil": "2026-12-20T06:46:32.561Z",
    "berita": [
     {
      "judul": "Cartel of building firms overcharged for schools and hospitals, regulator says",
