@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T20:56:32.555Z",
+ "diperbarui": "2026-12-21T00:06:33.787Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,20 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T20:56:32.555Z",
+   "diambil": "2026-12-21T00:06:33.787Z",
    "berita": [
+    {
+     "judul": "Pasar Saham Kehilangan Denyut, Porsi Investor Ritel Terjun ke 37%",
+     "tautan": "http://investortrust.id/market/126216/pasar-saham-kehilangan-denyut-porsi-investor-ritel-terjun-ke-37",
+     "waktu": "2026-12-20T23:42:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IHSG Cenderung Lanjutkan Technical Rebound Menuju 5.205, Tiga Saham Pilihan TLKM hingga TPIA",
+     "tautan": "http://investortrust.id/market/126214/ihsg-cenderung-lanjutkan-technical-rebound-menuju-5205-tiga-saham-pilihan-tlkm-hingga-tpia",
+     "waktu": "2026-12-20T23:18:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Indonesian Equities Face Deepest Year-End Liquidity Drought Since 2008 as IDX Scrambles to Revive Trading",
      "tautan": "http://investortrust.id/market/126208/indonesian-equities-face-deepest-year-end-liquidity-drought-since-2008-as-idx-scrambles-to-revive-trading",
@@ -56,18 +68,6 @@
      "tautan": "http://investortrust.id/market/126138/indonesian-businesses-push-for-january-2027-launch-of-eu-trade-pact-as-technical-readiness-takes-center-stage",
      "waktu": "2026-12-19T06:20:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Bitcoin Menguat 5%, Sentimen Pasar Masih di Zona Ketakutan Ekstrem",
-     "tautan": "http://investortrust.id/market/126130/bitcoin-menguat-5-sentimen-pasar-masih-di-zona-ketakutan-ekstrem",
-     "waktu": "2026-12-19T03:39:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Pendapatan VKTR Melonjak 49% Jadi Rp1,06 Triliun, Penjualan Kendaraan Listrik Melesat 91%",
-     "tautan": "http://investortrust.id/market/126132/pendapatan-vktr-melonjak-49-jadi-rp1-06-triliun-penjualan-kendaraan-listrik-melesat-91",
-     "waktu": "2026-12-19T03:38:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T20:56:32.555Z",
+   "diambil": "2026-12-21T00:06:33.787Z",
    "berita": [
     {
      "judul": "Menghadapi Perfect Storm 2027",
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-20T20:56:32.555Z",
+   "diambil": "2026-12-21T00:06:33.787Z",
    "berita": [
     {
      "judul": "I asked an AI bot to make my phone calls. Here's what happened",
