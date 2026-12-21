@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21T14:31:58.928Z",
+ "diperbarui": "2026-12-21T22:18:53.467Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-21T14:31:58.928Z",
+   "diambil": "2026-12-21T22:18:53.467Z",
    "berita": [
     {
      "judul": "Telkom (TLKM) Divestasi 70% Saham Collega ke Vela Software Bernilai Rp 304,9 Miliar",
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-21T14:31:58.928Z",
+   "diambil": "2026-12-21T22:18:53.467Z",
    "berita": [
     {
      "judul": "Menkeu Sambut Baik Peringkat Kredit R&I, Janjikan Tata Kelola APBN Secara Transparan",
@@ -147,12 +147,18 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-21T14:31:58.928Z",
+   "diambil": "2026-12-21T22:18:53.467Z",
    "berita": [
     {
-     "judul": "China threatens measures against US laws to restrict AI chip exports",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-21T14:30:59.000Z",
+     "judul": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "tautan": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-21T21:43:20.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-21T20:46:23.000Z",
      "situs": "BBC News"
     },
     {
@@ -164,7 +170,7 @@
     {
      "judul": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
      "tautan": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-21T10:22:56.000Z",
+     "waktu": "2026-12-21T14:53:39.000Z",
      "situs": "BBC News"
     },
     {
@@ -174,15 +180,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "South East Water shareholders exploring possible sale",
-     "tautan": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-21T10:50:14.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "We're optimistic about the new Spanish government",
      "tautan": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-21T00:27:51.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "South East Water shareholders exploring possible sale",
+     "tautan": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-21T10:50:14.000Z",
      "situs": "BBC News"
     },
     {
@@ -231,12 +237,6 @@
      "judul": "Amazon versus Walmart – the race for faster delivery",
      "tautan": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-18T00:02:50.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-     "tautan": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-18T08:12:12.000Z",
      "situs": "BBC News"
     }
    ]
