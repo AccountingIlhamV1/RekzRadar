@@ -1,13 +1,13 @@
 {
- "diperbarui": "2026-12-24T16:41:22.152Z",
+ "diperbarui": "2026-12-24T21:45:05.225Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-24T09:04:44.742Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-24T21:45:05.225Z",
    "berita": [
     {
      "judul": "Bangun Sekolah Rakyat di Sumut, KSO WEGE Raih Kontrak Rp 749,6 Miliar",
@@ -75,10 +75,16 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-24T09:04:44.742Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-24T21:45:05.225Z",
    "berita": [
+    {
+     "judul": "BI Beri Kelonggaran Dokumen 'Underlying' untuk Eksportir yang Butuh Valas",
+     "tautan": "http://investortrust.id/macro/126631/bi-beri-kelonggaran-dokumen-underlying-untuk-eksportir-yang-butuh-valas",
+     "waktu": "2026-12-24T13:01:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Komite Pengarah BPDP Setujui Pembebasan Pungutan Ekspor Sawit ke Uni Eropa dan Penguatan ISPO",
      "tautan": "http://investortrust.id/macro/126604/komite-pengarah-bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa-dan-penguatan-ispo",
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/126483/wapres-amran-ungkap-nasib-rupiah-usai-bertemu-ekonom",
      "waktu": "2026-12-23T05:09:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Rupiah Pagi Ini 18.440 per Dolar AS",
-     "tautan": "http://investortrust.id/macro/126456/rupiah-pagi-ini-18440-per-dolar-as",
-     "waktu": "2026-12-23T02:51:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-24T16:41:22.152Z",
+   "diambil": "2026-12-24T21:45:05.225Z",
    "berita": [
     {
      "judul": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -165,6 +165,12 @@
      "judul": "US and China agree to extend trade truce by six months",
      "tautan": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-24T14:25:11.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "tautan": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-24T19:16:27.000Z",
      "situs": "BBC News"
     },
     {
@@ -231,12 +237,6 @@
      "judul": "Roblox sued for 'empty promises' over child safety",
      "tautan": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-22T11:56:42.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "'They could end up being your boss': The risks and rewards of workplace romances",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-22T00:01:13.000Z",
      "situs": "BBC News"
     }
    ]
