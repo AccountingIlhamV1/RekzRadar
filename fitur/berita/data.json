@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-23T21:48:49.635Z",
+ "diperbarui": "2026-12-24T02:06:04.254Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-23T21:48:49.635Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-23T21:48:49.635Z",
    "berita": [
     {
@@ -147,8 +147,14 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-23T21:48:49.635Z",
+   "diambil": "2026-12-24T02:06:04.254Z",
    "berita": [
+    {
+     "judul": "US and China agree to extend trade truce by six months",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-24T00:39:29.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Pet owners given more information on vet costs as reforms kick in",
      "tautan": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
@@ -231,12 +237,6 @@
      "judul": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
      "tautan": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-22T03:30:59.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-     "tautan": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-21T20:46:23.000Z",
      "situs": "BBC News"
     }
    ]
