@@ -1,14 +1,56 @@
 {
- "diperbarui": "2026-12-24T02:06:04.254Z",
+ "diperbarui": "2026-12-24T09:04:44.742Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-23T21:48:49.635Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-24T09:04:44.742Z",
    "berita": [
+    {
+     "judul": "Bangun Sekolah Rakyat di Sumut, KSO WEGE Raih Kontrak Rp 749,6 Miliar",
+     "tautan": "http://investortrust.id/market/126594/bangun-sekolah-rakyat-di-sumut-kso-wege-raih-kontrak-rp-749-6-miliar",
+     "waktu": "2026-12-24T05:11:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Saham TAPG dan STAA Jadi Pilihan Teratas, Ini Peluang Cuan dari Sektor Sawit pada 2027",
+     "tautan": "http://investortrust.id/market/126582/saham-tapg-dan-staa-jadi-pilihan-teratas-ini-peluang-cuan-dari-sektor-sawit-pada-2027",
+     "waktu": "2026-12-24T03:02:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Pangkas 12 Anak Usaha, Semen Indonesia (SMGR) Merger Bisnis Beton dan Distribusi",
+     "tautan": "http://investortrust.id/market/126577/pangkas-12-anak-usaha-semen-indonesia-smgr-merger-bisnis-beton-dan-distribusi",
+     "waktu": "2026-12-24T02:07:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Nomura Warns Near-Record El Niño Threatens Indonesia’s Inflation Target and Tight Fiscal Buffers in 2027",
+     "tautan": "http://investortrust.id/market/126576/nomura-warns-near-record-el-nino-threatens-indonesias-inflation-target-and-tight-fiscal-buffers-in-2027",
+     "waktu": "2026-12-24T01:17:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "BEI Perpanjang Ketentuan Auto Rejection Bawah Harga Saham hingga Juni 2027",
+     "tautan": "http://investortrust.id/market/126571/bei-perpanjang-ketentuan-auto-rejection-bawah-hingga-juni-2027",
+     "waktu": "2026-12-24T00:13:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Bitget Kantongi Lisensi VARA Dubai dan Otorisasi MiCAR Austria",
+     "tautan": "http://investortrust.id/market/126569/bitget-kantongi-lisensi-vara-dubai-dan-otorisasi-micar-austria",
+     "waktu": "2026-12-23T23:18:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Ajaib: Tahun Menjelang ‘Halving’ Selalu Hijau, 2027 Berpeluang Jadi Titik Balik Bitcoin",
+     "tautan": "http://investortrust.id/market/126567/ajaib-tahun-menjelang-halving-selalu-hijau-2027-berpeluang-jadi-titik-balik-bitcoin",
+     "waktu": "2026-12-23T23:08:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "KSEI Buka Akses Investor Eropa ke Produk Investasi RI Lewat ICSD",
      "tautan": "http://investortrust.id/market/126559/ksei-buka-akses-investor-eropa-ke-produk-investasi-ri-lewat-icsd",
@@ -26,48 +68,6 @@
      "tautan": "http://investortrust.id/market/126549/bakrie-plantations-genjot-modal-dasar-jadi-rp11-74-triliun-siapkan-ekspansi-usaha",
      "waktu": "2026-12-23T13:01:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "KSEI Siapkan Rp 5 Miliar untuk Korban Manipulasi Saham, Pencairan Tunggu OJK",
-     "tautan": "http://investortrust.id/market/126546/ksei-siapkan-rp-5-miliar-untuk-korban-manipulasi-saham-pencairan-tunggu-ojk",
-     "waktu": "2026-12-23T12:30:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "KSEI: 5 Sektor Saham Paling Royal Bagikan Dividen di 2026, Perbankan Terbesar Rp 83,88 Triliun",
-     "tautan": "http://investortrust.id/market/126545/ksei-5-sektor-saham-paling-royal-bagikan-dividen-di-2026-perbankan-terbesar-rp-83-88-triliun",
-     "waktu": "2026-12-23T12:27:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Avia Avian (AVIA) Tambah Kepemilikan Dextone Jadi 37,5%",
-     "tautan": "http://investortrust.id/market/126543/avia-avian-avia-tambah-kepemilikan-dextone-jadi-37-5",
-     "waktu": "2026-12-23T12:07:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Pemodal Asing Berbalik Net Buy Rp 31,16 Miliar, Terbanyak Disumbangkan SMMA dan BBCA",
-     "tautan": "http://investortrust.id/market/126539/pemodal-asing-berbalik-net-buy-rp-31-16-miliar-terbanyak-disumbangkan-smma-dan-bbca",
-     "waktu": "2026-12-23T11:44:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "TBS Energi (TOBA) Gandeng PLN Bangun PLTA Wado 50 MW di Sumedang, Ini Target Operasinya",
-     "tautan": "http://investortrust.id/market/126537/tbs-energi-toba-gandeng-pln-bangun-plta-wado-50-mw-di-sumedang-ini-target-operasinya",
-     "waktu": "2026-12-23T11:40:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "BRI to Sell 67% Stake in BRI Danareksa Sekuritas to BNI for Rp 770.5 Billion",
-     "tautan": "http://investortrust.id/market/126534/bri-to-sell-67-stake-in-bri-danareksa-sekuritas-to-bni-for-rp-7705-billion",
-     "waktu": "2026-12-23T11:18:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Gegara Transaksi DSSA, OJK Jatuhkan Sanksi 3 Sekuritas dan 8 Orang",
-     "tautan": "http://investortrust.id/market/126530/gegara-transaksi-dssa-ojk-jatuhkan-sanksi-3-sekuritas-dan-8-orang",
-     "waktu": "2026-12-23T10:39:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -75,10 +75,28 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-23T21:48:49.635Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-24T09:04:44.742Z",
    "berita": [
+    {
+     "judul": "Komite Pengarah BPDP Setujui Pembebasan Pungutan Ekspor Sawit ke Uni Eropa dan Penguatan ISPO",
+     "tautan": "http://investortrust.id/macro/126604/komite-pengarah-bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa-dan-penguatan-ispo",
+     "waktu": "2026-12-24T07:58:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Penyaluran BSU via PT Pos Capai 78,74%, Dana Rp 1,23 Triliun Mengalir ke 2,06 Juta Pekerja",
+     "tautan": "http://investortrust.id/macro/126600/penyaluran-bsu-via-pt-pos-capai-78-74-dana-rp-1-23-triliun-mengalir-ke-2-06-juta-pekerja",
+     "waktu": "2026-12-24T07:34:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Rupiah Menguat Jelang Libur Natal 2026",
+     "tautan": "http://investortrust.id/macro/126586/rupiah-menguat-jelang-libur-natal-2026",
+     "waktu": "2026-12-24T03:25:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Program Stimulus Ekonomi Berlanjut pada Tahun Mendatang, Pemerintah Susun Strategi",
      "tautan": "http://investortrust.id/macro/126553/program-stimulus-ekonomi-berlanjut-pada-tahun-mendatang-pemerintah-susun-strategi",
@@ -120,24 +138,6 @@
      "tautan": "http://investortrust.id/macro/126456/rupiah-pagi-ini-18440-per-dolar-as",
      "waktu": "2026-12-23T02:51:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Indonesian Police Seize 370.8 Tons of Drugs Worth Rp 58.15 Trillion in 2026 and Vow Zero-Tolerance Purge",
-     "tautan": "http://investortrust.id/macro/126429/indonesian-police-seize-3708-tons-of-drugs-worth-rp-5815-trillion-in-2026-and-vow-zero-tolerance-purge",
-     "waktu": "2026-12-22T15:41:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Rupiah Ditutup Melemah ke Rp 18.446 Per Dolar AS Hari Ini",
-     "tautan": "http://investortrust.id/macro/126426/rupiah-ditutup-melemah-ke-rp-18446-per-dolar-as-hari-ini",
-     "waktu": "2026-12-22T11:30:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Sambut Hari Ibu, Celios Minta Pemerintah Bebaskan PPN Pembalut Perempuan",
-     "tautan": "http://investortrust.id/macro/126365/sambut-hari-ibu-celios-minta-pemerintah-bebaskan-ppn-pembalut-perempuan",
-     "waktu": "2026-12-22T06:01:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,18 +147,24 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-24T02:06:04.254Z",
+   "diambil": "2026-12-24T09:04:44.742Z",
    "berita": [
     {
      "judul": "US and China agree to extend trade truce by six months",
      "tautan": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-24T00:39:29.000Z",
+     "waktu": "2026-12-24T04:50:47.000Z",
      "situs": "BBC News"
     },
     {
      "judul": "Pet owners given more information on vet costs as reforms kick in",
      "tautan": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-23T15:14:00.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-24T03:20:17.000Z",
      "situs": "BBC News"
     },
     {
@@ -231,12 +237,6 @@
      "judul": "US passes bill to ban prediction market bets on death and war",
      "tautan": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-22T02:55:57.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-     "tautan": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-22T03:30:59.000Z",
      "situs": "BBC News"
     }
    ]
