@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-26T08:03:06.980Z",
+ "diperbarui": "2026-12-26T15:01:27.642Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-26T08:03:06.980Z",
+   "diambil": "2026-12-26T15:01:27.642Z",
    "berita": [
     {
      "judul": "Barito Renewables (BREN) Tunjuk Direktur Hsing Chee Chiam Rangkap Jabatan Corporate Secretary",
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-26T08:03:06.980Z",
+   "diambil": "2026-12-26T15:01:27.642Z",
    "berita": [
     {
      "judul": "BI Beri Kelonggaran Dokumen 'Underlying' untuk Eksportir yang Butuh Valas",
@@ -147,8 +147,20 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-26T08:03:06.980Z",
+   "diambil": "2026-12-26T15:01:27.642Z",
    "berita": [
+    {
+     "judul": "Boxing Day sales off to steady start, early data suggests",
+     "tautan": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-26T13:45:48.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+     "tautan": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-26T09:50:53.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "China warns of global economic chaos over US chip law",
      "tautan": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -168,27 +180,27 @@
      "situs": "BBC News"
     },
     {
-     "judul": "US and China agree to extend trade truce by six months",
-     "tautan": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-24T14:25:11.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "Demand for cash jumps in Canada after cyber-attack warning",
      "tautan": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-24T19:16:27.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Pet owners given more information on vet costs as reforms kick in",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-23T15:14:00.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
      "tautan": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-24T03:20:17.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "US and China agree to extend trade truce by six months",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-24T14:25:11.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Pet owners given more information on vet costs as reforms kick in",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-23T15:14:00.000Z",
      "situs": "BBC News"
     },
     {
@@ -225,18 +237,6 @@
      "judul": "Why TV prices are beating inflation",
      "tautan": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-23T00:01:37.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "China and EU criticise US move to restrict AI chip exports",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-22T14:38:28.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "UK government borrows less than expected in November",
-     "tautan": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-22T10:32:49.000Z",
      "situs": "BBC News"
     }
    ]
