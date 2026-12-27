@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T16:44:42.071Z",
+ "diperbarui": "2026-12-27T21:12:26.595Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T16:44:42.071Z",
+   "diambil": "2026-12-27T21:12:26.595Z",
    "berita": [
     {
      "judul": "Bitcoin Gagal Bertahan di Atas US$50.000, Terancam Anjlok 44% Sepanjang 2026",
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T16:44:42.071Z",
+   "diambil": "2026-12-27T21:12:26.595Z",
    "berita": [
     {
      "judul": "BI Beri Kelonggaran Dokumen 'Underlying' untuk Eksportir yang Butuh Valas",
@@ -147,12 +147,12 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T16:44:42.071Z",
+   "diambil": "2026-12-27T21:12:26.595Z",
    "berita": [
     {
      "judul": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
      "tautan": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-27T14:00:47.000Z",
+     "waktu": "2026-12-27T19:16:26.000Z",
      "situs": "BBC News"
     },
     {
@@ -165,6 +165,18 @@
      "judul": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
      "tautan": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-26T09:50:53.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Historic Paris BHV department store closes after 170 years",
+     "tautan": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-27T16:09:39.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Record rush to court before no-fault evictions ended",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-27T08:03:38.000Z",
      "situs": "BBC News"
     },
     {
@@ -225,18 +237,6 @@
      "judul": "Why new US chip controls will be all but impossible to enforce",
      "tautan": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-23T09:57:01.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "tautan": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-23T12:36:17.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-     "tautan": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-23T03:03:02.000Z",
      "situs": "BBC News"
     }
    ]
