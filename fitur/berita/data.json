@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T09:40:43.677Z",
+ "diperbarui": "2026-12-27T16:44:42.071Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T09:40:43.677Z",
+   "diambil": "2026-12-27T16:44:42.071Z",
    "berita": [
     {
      "judul": "Bitcoin Gagal Bertahan di Atas US$50.000, Terancam Anjlok 44% Sepanjang 2026",
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T09:40:43.677Z",
+   "diambil": "2026-12-27T16:44:42.071Z",
    "berita": [
     {
      "judul": "BI Beri Kelonggaran Dokumen 'Underlying' untuk Eksportir yang Butuh Valas",
@@ -147,8 +147,14 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T09:40:43.677Z",
+   "diambil": "2026-12-27T16:44:42.071Z",
    "berita": [
+    {
+     "judul": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+     "tautan": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-27T14:00:47.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Boxing Day sales footfall down 11% year on year",
      "tautan": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -174,15 +180,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Sale of Meta smart glasses banned in Netherlands",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-24T16:40:54.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "Demand for cash jumps in Canada after cyber-attack warning",
      "tautan": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-24T19:16:27.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Sale of Meta smart glasses banned in Netherlands",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-24T16:40:54.000Z",
      "situs": "BBC News"
     },
     {
@@ -231,12 +237,6 @@
      "judul": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
      "tautan": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-23T03:03:02.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Why TV prices are beating inflation",
-     "tautan": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-23T00:01:37.000Z",
      "situs": "BBC News"
     }
    ]
