@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-27T21:12:26.595Z",
+ "diperbarui": "2026-12-28T01:26:14.490Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T21:12:26.595Z",
+   "diambil": "2026-12-28T01:26:14.490Z",
    "berita": [
+    {
+     "judul": "IHSG Diprediksi Bergerak Terbatas Hari Ini, Tiga Saham AMRT hingga SIDO Layak Dilirik",
+     "tautan": "http://investortrust.id/market/126754/ihsg-diprediksi-bergerak-terbatas-hari-ini-tiga-saham-amrt-hingga-sido-layak-dilirik",
+     "waktu": "2026-12-27T22:49:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Bitcoin Gagal Bertahan di Atas US$50.000, Terancam Anjlok 44% Sepanjang 2026",
      "tautan": "http://investortrust.id/market/126740/bitcoin-gagal-bertahan-di-atas-us50000-terancam-anjlok-44-sepanjang-2026",
@@ -62,12 +68,6 @@
      "tautan": "http://investortrust.id/market/126698/penjualan-mpix-tumbuh-23-4-strategi-ai-dan-qris-soundbox-dorong-efisiensi-perseroan",
      "waktu": "2026-12-26T04:34:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "PT Pos Indonesia Komitmen Selesaikan Pembayaran Sukuk Ijarah Juni 2027",
-     "tautan": "http://investortrust.id/market/126696/pt-pos-indonesia-komitmen-selesaikan-pembayaran-sukuk-ijarah-juni-2027",
-     "waktu": "2026-12-26T03:55:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T21:12:26.595Z",
+   "diambil": "2026-12-28T01:26:14.490Z",
    "berita": [
     {
      "judul": "BI Beri Kelonggaran Dokumen 'Underlying' untuk Eksportir yang Butuh Valas",
@@ -147,8 +147,14 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-27T21:12:26.595Z",
+   "diambil": "2026-12-28T01:26:14.490Z",
    "berita": [
+    {
+     "judul": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "tautan": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-27T22:57:46.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
      "tautan": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
@@ -177,12 +183,6 @@
      "judul": "Record rush to court before no-fault evictions ended",
      "tautan": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-27T08:03:38.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "China warns of global economic chaos over US chip law",
-     "tautan": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-25T14:01:20.000Z",
      "situs": "BBC News"
     },
     {
@@ -222,6 +222,12 @@
      "situs": "BBC News"
     },
     {
+     "judul": "China warns of global economic chaos over US chip law",
+     "tautan": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-25T14:01:20.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Giant airship company goes into administration",
      "tautan": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-24T13:34:28.000Z",
@@ -231,12 +237,6 @@
      "judul": "Festive 1p supermarket veg sale causes farmer fury",
      "tautan": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-22T15:02:11.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Why new US chip controls will be all but impossible to enforce",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-23T09:57:01.000Z",
      "situs": "BBC News"
     }
    ]
