@@ -1,72 +1,72 @@
 {
- "diperbarui": "2026-12-29T10:17:09.628Z",
+ "diperbarui": "2026-12-29T18:10:25.504Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-29T02:42:24.945Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-29T18:10:25.504Z",
    "berita": [
     {
-     "judul": "Indonesia’s Bond and Rights Issue Engine Lifts 2026 Funding Past $12.12 Billion Despite Steep IPO Freeze",
-     "tautan": "http://investortrust.id/market/126835/indonesias-bond-and-rights-issue-engine-lifts-2026-funding-past-1212-billion-despite-steep-ipo-freeze",
-     "waktu": "2026-12-29T02:38:00.000Z",
+     "judul": "Incar Pasar Global, Victoria Care (VICI) Jajaki Sinergi dengan Secret Garden",
+     "tautan": "http://investortrust.id/market/126890/incar-pasar-global-victoria-care-vici-jajaki-sinergi-dengan-secret-garden",
+     "waktu": "2026-12-29T12:18:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Prabowo Subianto Plans 400 New Hospitals and 10,000 Clinic Renovations Starting Early 2027",
-     "tautan": "http://investortrust.id/market/126834/prabowo-subianto-plans-400-new-hospitals-and-10-000-clinic-renovations-starting-early-2027",
-     "waktu": "2026-12-29T02:18:00.000Z",
+     "judul": "Indeks CFX10 Menguat 1,54%, Mayoritas Aset Kripto Kompak Bergerak di Zona Hijau",
+     "tautan": "http://investortrust.id/market/126880/indeks-cfx10-menguat-1-54-mayoritas-aset-kripto-kompak-bergerak-di-zona-hijau",
+     "waktu": "2026-12-29T10:16:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "BNBR Gelar Private Placement XIII, Bidik Pendanaan Proyek PSEL US$ 18,35 Juta",
-     "tautan": "http://investortrust.id/market/126816/bnbr-gelar-private-placement-xiii-bidik-pendanaan-proyek-psel-us-18-35-juta",
-     "waktu": "2026-12-28T14:52:00.000Z",
+     "judul": "Jelang Tutup Tahun, IHSG Ditutup Anjlok 1,03% ke Level 5.120",
+     "tautan": "http://investortrust.id/market/126885/jelang-tutup-tahun-ihsg-ditutup-anjlok-1-03-ke-level-5120",
+     "waktu": "2026-12-29T10:10:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Cinema XXI (CNMA) Cari Jalan Tambah Porsi Saham Publik, Rights Issue Masuk Opsi",
-     "tautan": "http://investortrust.id/market/126815/cinema-xxi-cnma-cari-jalan-tambah-porsi-saham-publik-rights-issue-masuk-opsi",
-     "waktu": "2026-12-28T14:49:00.000Z",
+     "judul": "Siap Ekspansi Pabrik CPKO, Modal Dasar UNSP Naik Rp 6,25 Triliun",
+     "tautan": "http://investortrust.id/market/126873/siap-ekspansi-pabrik-cpko-modal-dasar-unsp-naik-rp-6-25-triliun",
+     "waktu": "2026-12-29T09:12:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Pemerintah Tambah Rp 4,75 Triliun untuk Tunjangan Guru ASN Daerah",
-     "tautan": "http://investortrust.id/market/126814/pemerintah-tambah-rp-4-75-triliun-untuk-tunjangan-guru-asn-daerah",
-     "waktu": "2026-12-28T14:43:00.000Z",
+     "judul": "Target IHSG 2027 Dipangkas ke 6.400, Ini Deretan Risiko yang Membayangi",
+     "tautan": "http://investortrust.id/market/126868/target-ihsg-2027-dipangkas-ke-6400-ini-deretan-risiko-yang-membayangi",
+     "waktu": "2026-12-29T08:35:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Himpunan Dana Obligasi & ‘Rights Issue’ di BEI 2026 Tembus Rp 223 Triliun",
-     "tautan": "http://investortrust.id/market/126813/himpunan-dana-obligasi-rights-issue-di-bei-2026-tembus-rp-223-triliun",
-     "waktu": "2026-12-28T14:31:00.000Z",
+     "judul": "Indonesia Imposes 60% Minimum State-Take Rule on Select Miners, Sending Mining Stocks and JCI Sharply Lower",
+     "tautan": "http://investortrust.id/market/126872/indonesia-imposes-60-minimum-state-take-rule-on-select-miners-sending-mining-stocks-and-jci-sharply-lower",
+     "waktu": "2026-12-29T08:08:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "IPO 2026 Sepi, BEI: Reformasi Butuh Pengorbanan",
-     "tautan": "http://investortrust.id/market/126809/ipo-2026-sepi-bei-reformasi-butuh-pengorbanan",
-     "waktu": "2026-12-28T12:29:00.000Z",
+     "judul": "Mirae Asset Proyeksi IHSG Tembus 5.800 pada 2027, Investor Diminta Selektif",
+     "tautan": "http://investortrust.id/market/126864/mirae-asset-proyeksi-ihsg-tembus-5800-pada-2027-investor-diminta-selektif",
+     "waktu": "2026-12-29T07:59:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Strategi Ekspansi Cinema XXI: Bidik Kota yang Belum Tergarap",
-     "tautan": "http://investortrust.id/market/126799/strategi-ekspansi-cinema-xxi-bidik-kota-yang-belum-tergarap",
-     "waktu": "2026-12-28T10:40:00.000Z",
+     "judul": "IHSG Sesi I Ditutup Ambles 1,61%, Sektor Tambang Jadi Beban",
+     "tautan": "http://investortrust.id/market/126854/ihsg-sesi-i-ditutup-ambles-1-61-sektor-tambang-jadi-beban",
+     "waktu": "2026-12-29T06:47:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "IHSG Terkoreksi 0,30%, Mayoritas Sektor Saham Melemah",
-     "tautan": "http://investortrust.id/market/126794/ihsg-terkoreksi-0-30-mayoritas-sektor-saham-melemah",
-     "waktu": "2026-12-28T10:33:00.000Z",
+     "judul": "Kinerja Emiten MIND ID Makin ‘Moncer’, Sektor Pertambangan Indonesia Kian Menarik di Mata Investor",
+     "tautan": "http://investortrust.id/market/126850/kinerja-emiten-mind-id-makin-moncer-sektor-pertambangan-indonesia-kian-menarik-di-mata-investor",
+     "waktu": "2026-12-29T05:08:00.000Z",
      "situs": "Investortrust"
     },
     {
-     "judul": "Likuiditas Tipis Bayangi IHSG, IPOT Andalkan Window Dressing dan Rekomendasikan Tiga Saham Ini",
-     "tautan": "http://investortrust.id/market/126787/likuiditas-tipis-bayangi-ihsg-ipot-andalkan-window-dressing-dan-rekomendasikan-tiga-saham-ini",
-     "waktu": "2026-12-28T09:15:00.000Z",
+     "judul": "BEI Tegaskan Komitmen Anti Suap, Insan Bursa Dilarang Terima Gratifikasi",
+     "tautan": "http://investortrust.id/market/126848/bei-tegaskan-komitmen-anti-suap-insan-bursa-dilarang-terima-gratifikasi",
+     "waktu": "2026-12-29T04:59:00.000Z",
      "situs": "Investortrust"
     }
    ]
@@ -75,10 +75,34 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-29T02:42:24.945Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-29T18:10:25.504Z",
    "berita": [
+    {
+     "judul": "Kemenkeu Keluarkan Aturan Fasilitas Pajak PPh Final 0% untuk Penatausahaan Danantara",
+     "tautan": "http://investortrust.id/macro/126896/kemenkeu-keluarkan-aturan-fasilitas-pajak-pph-final-0-untuk-penatausahaan-danantara",
+     "waktu": "2026-12-29T13:13:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Pemerintah Siapkan Program Perumahan untuk Kelas Menengah, Ada Bunga Tetap untuk 15 Tahun",
+     "tautan": "http://investortrust.id/macro/126857/pemerintah-siapkan-program-perumahan-untuk-kelas-menengah-bunga-tetap-untuk-15-tahun",
+     "waktu": "2026-12-29T07:04:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Kemenkeu Tetapkan Setoran PNBP Tambahan, Perusahaan Tambang Dikenai Tarif 60%",
+     "tautan": "http://investortrust.id/macro/126844/kemenkeu-tetapkan-setoran-pnbp-tambahan-perusahaan-tambang-dikenai-tarif-60",
+     "waktu": "2026-12-29T04:42:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Rupiah Bergerak Melemah 0,16% ke Rp 18.486 per Dolar AS",
+     "tautan": "http://investortrust.id/macro/126839/rupiah-bergerak-melemah-0-16-ke-rp-18486-per-dolar-as",
+     "waktu": "2026-12-29T03:17:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Prabowo Subianto Says Mining Revenue Tops $9.21 Billion and Predicts Rupiah Rebound",
      "tautan": "http://investortrust.id/macro/126833/prabowo-subianto-says-mining-revenue-tops-921-billion-and-predicts-rupiah-rebound",
@@ -114,30 +138,6 @@
      "tautan": "http://investortrust.id/macro/126604/komite-pengarah-bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa-dan-penguatan-ispo",
      "waktu": "2026-12-24T07:58:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Penyaluran BSU via PT Pos Capai 78,74%, Dana Rp 1,23 Triliun Mengalir ke 2,06 Juta Pekerja",
-     "tautan": "http://investortrust.id/macro/126600/penyaluran-bsu-via-pt-pos-capai-78-74-dana-rp-1-23-triliun-mengalir-ke-2-06-juta-pekerja",
-     "waktu": "2026-12-24T07:34:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Rupiah Menguat Jelang Libur Natal 2026",
-     "tautan": "http://investortrust.id/macro/126586/rupiah-menguat-jelang-libur-natal-2026",
-     "waktu": "2026-12-24T03:25:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Program Stimulus Ekonomi Berlanjut pada Tahun Mendatang, Pemerintah Susun Strategi",
-     "tautan": "http://investortrust.id/macro/126553/program-stimulus-ekonomi-berlanjut-pada-tahun-mendatang-pemerintah-susun-strategi",
-     "waktu": "2026-12-23T14:21:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Dampingi Pembangunan Papua, 20 Ekonom Diminta Susun Pra-FS Pabrik Sagu oleh Wapres",
-     "tautan": "http://investortrust.id/macro/126528/dampingi-pembangunan-papua-20-ekonom-diminta-susun-pra-fs-pabrik-sagu-oleh-wapres",
-     "waktu": "2026-12-23T10:16:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,8 +147,14 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-29T10:17:09.628Z",
+   "diambil": "2026-12-29T18:10:25.504Z",
    "berita": [
+    {
+     "judul": "Discount retailer Poundstretcher on brink of administration",
+     "tautan": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-29T16:18:28.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "'I'm not a size 10!' - Your rights to return Christmas presents",
      "tautan": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
@@ -180,15 +186,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-     "tautan": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-26T09:50:53.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "Historic Paris BHV department store closes after 170 years",
      "tautan": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-27T16:09:39.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+     "tautan": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-26T09:50:53.000Z",
      "situs": "BBC News"
     },
     {
@@ -231,12 +237,6 @@
      "judul": "Pet owners given more information on vet costs as reforms kick in",
      "tautan": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-23T15:14:00.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "China warns of global economic chaos over US chip law",
-     "tautan": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-25T14:01:20.000Z",
      "situs": "BBC News"
     }
    ]
