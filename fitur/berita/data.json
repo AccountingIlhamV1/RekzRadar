@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-29T02:42:24.945Z",
+ "diperbarui": "2026-12-29T10:17:09.628Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-29T02:42:24.945Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-29T02:42:24.945Z",
    "berita": [
     {
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-29T02:42:24.945Z",
+   "diambil": "2026-12-29T10:17:09.628Z",
    "berita": [
     {
      "judul": "'I'm not a size 10!' - Your rights to return Christmas presents",
