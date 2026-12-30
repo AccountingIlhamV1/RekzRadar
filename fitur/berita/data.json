@@ -1,14 +1,44 @@
 {
- "diperbarui": "2026-12-29T23:49:35.861Z",
+ "diperbarui": "2026-12-30T04:18:54.095Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-29T18:10:25.504Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-30T04:18:54.095Z",
    "berita": [
+    {
+     "judul": "Rupiah di Penghujung Tahun Melemah ke Rp18.492 per Dolar AS",
+     "tautan": "http://investortrust.id/market/126935/rupiah-di-penghujung-tahun-melemah-ke-rp18492-per-dolar-as",
+     "waktu": "2026-12-30T03:37:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IHSG Tergelincir pada Pembukaan Terakhir Perdagangan 2026",
+     "tautan": "http://investortrust.id/market/126932/ihsg-tergelincir-pada-pembukaan-terakhir-perdagangan-2026",
+     "waktu": "2026-12-30T03:10:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Perdagangan Hari Terakhir 2026, IHSG Berpeluang Uji ‘Support’ 5.076, Investor Diminta Selektif Akumulasi Saham",
+     "tautan": "http://investortrust.id/market/126927/perdagangan-terakhir-2026-ihsg-berpeluang-uji-support-5076-investor-diminta-selektif-akumulasi-saham",
+     "waktu": "2026-12-30T01:55:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Tuna Satak, Bathi Sanak: Mengapa Sekuritas Harus Menjadi Penjaga Pertama Pasar",
+     "tautan": "http://investortrust.id/market/126915/tuna-satak-bathi-sanak-mengapa-sekuritas-harus-menjadi-penjaga-pertama-pasar-",
+     "waktu": "2026-12-29T18:44:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Dana Investasi Institusi Dunia Mencapai US$92,76 Triliun",
+     "tautan": "http://investortrust.id/market/126913/dana-investasi-institusi-dunia-mencapai-us92-76-triliun",
+     "waktu": "2026-12-29T17:49:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Incar Pasar Global, Victoria Care (VICI) Jajaki Sinergi dengan Secret Garden",
      "tautan": "http://investortrust.id/market/126890/incar-pasar-global-victoria-care-vici-jajaki-sinergi-dengan-secret-garden",
@@ -38,36 +68,6 @@
      "tautan": "http://investortrust.id/market/126868/target-ihsg-2027-dipangkas-ke-6400-ini-deretan-risiko-yang-membayangi",
      "waktu": "2026-12-29T08:35:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Indonesia Imposes 60% Minimum State-Take Rule on Select Miners, Sending Mining Stocks and JCI Sharply Lower",
-     "tautan": "http://investortrust.id/market/126872/indonesia-imposes-60-minimum-state-take-rule-on-select-miners-sending-mining-stocks-and-jci-sharply-lower",
-     "waktu": "2026-12-29T08:08:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Mirae Asset Proyeksi IHSG Tembus 5.800 pada 2027, Investor Diminta Selektif",
-     "tautan": "http://investortrust.id/market/126864/mirae-asset-proyeksi-ihsg-tembus-5800-pada-2027-investor-diminta-selektif",
-     "waktu": "2026-12-29T07:59:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "IHSG Sesi I Ditutup Ambles 1,61%, Sektor Tambang Jadi Beban",
-     "tautan": "http://investortrust.id/market/126854/ihsg-sesi-i-ditutup-ambles-1-61-sektor-tambang-jadi-beban",
-     "waktu": "2026-12-29T06:47:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Kinerja Emiten MIND ID Makin ‘Moncer’, Sektor Pertambangan Indonesia Kian Menarik di Mata Investor",
-     "tautan": "http://investortrust.id/market/126850/kinerja-emiten-mind-id-makin-moncer-sektor-pertambangan-indonesia-kian-menarik-di-mata-investor",
-     "waktu": "2026-12-29T05:08:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "BEI Tegaskan Komitmen Anti Suap, Insan Bursa Dilarang Terima Gratifikasi",
-     "tautan": "http://investortrust.id/market/126848/bei-tegaskan-komitmen-anti-suap-insan-bursa-dilarang-terima-gratifikasi",
-     "waktu": "2026-12-29T04:59:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -75,9 +75,9 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-29T18:10:25.504Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-30T04:18:54.095Z",
    "berita": [
     {
      "judul": "Kemenkeu Keluarkan Aturan Fasilitas Pajak PPh Final 0% untuk Penatausahaan Danantara",
@@ -147,12 +147,24 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-29T23:49:35.861Z",
+   "diambil": "2026-12-30T04:18:54.095Z",
    "berita": [
     {
      "judul": "Discount retailer Poundstretcher on brink of administration",
      "tautan": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-29T16:18:28.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Google says cutting-edge AI code stolen in Christmas hack",
+     "tautan": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-30T03:43:45.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "India's biggest corporate feuds that went public in 2026",
+     "tautan": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-30T01:40:10.000Z",
      "situs": "BBC News"
     },
     {
@@ -225,18 +237,6 @@
      "judul": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
      "tautan": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-24T03:20:17.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "US and China agree to extend trade truce by six months",
-     "tautan": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-24T14:25:11.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Pet owners given more information on vet costs as reforms kick in",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-23T15:14:00.000Z",
      "situs": "BBC News"
     }
    ]
