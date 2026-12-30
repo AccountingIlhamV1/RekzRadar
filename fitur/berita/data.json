@@ -1,12 +1,12 @@
 {
- "diperbarui": "2026-12-30T12:04:54.368Z",
+ "diperbarui": "2026-12-30T19:47:05.934Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-30T12:04:54.368Z",
    "berita": [
     {
@@ -75,8 +75,8 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "ok",
-   "pesan": "",
+   "status": "gagal",
+   "pesan": "HTTP 429",
    "diambil": "2026-12-30T12:04:54.368Z",
    "berita": [
     {
@@ -147,8 +147,20 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-30T12:04:54.368Z",
+   "diambil": "2026-12-30T19:47:05.934Z",
    "berita": [
+    {
+     "judul": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "tautan": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-30T16:27:31.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-30T15:32:19.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Google says cutting-edge AI code stolen in Christmas hack",
      "tautan": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -225,18 +237,6 @@
      "judul": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
      "tautan": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-24T15:28:06.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Demand for cash jumps in Canada after cyber-attack warning",
-     "tautan": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-24T19:16:27.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Sale of Meta smart glasses banned in Netherlands",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-24T16:40:54.000Z",
      "situs": "BBC News"
     }
    ]
