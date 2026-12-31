@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T07:34:42.584Z",
+ "diperbarui": "2026-12-31T15:53:21.893Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,26 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-31T07:34:42.584Z",
+   "diambil": "2026-12-31T15:53:21.893Z",
    "berita": [
+    {
+     "judul": "OJK Hits Five Indonesian Brokerages and 17 Executives With Rp 20.88 Billion Fines and License Freezes",
+     "tautan": "http://investortrust.id/market/127102/ojk-hits-five-indonesian-brokerages-and-17-executives-with-rp-2088-billion-fines-and-license-freezes",
+     "waktu": "2026-12-31T14:35:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Thareq Kemal Habibie, Youngest Son of Former President B.J. Habibie, Dies Peacefully at 60",
+     "tautan": "http://investortrust.id/market/127101/thareq-kemal-habibie-youngest-son-of-former-president-bj-habibie-dies-peacefully-at-60",
+     "waktu": "2026-12-31T14:18:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Indonesia Rallies to Defend MSCI Status as Police Uncover Rp 10.6 Trillion Stock Manipulation Scheme",
+     "tautan": "http://investortrust.id/market/127069/indonesia-rallies-to-defend-msci-status-as-police-uncover-rp-106-trillion-stock-manipulation-scheme",
+     "waktu": "2026-12-31T07:33:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Dorong Pemenuhan Minimal ‘Free Float’ Terbaru, OJK Siapkan Relaksasi Kebijakan Awal Tahun Depan",
      "tautan": "http://investortrust.id/market/127062/dorong-pemenuhan-minimal-free-float-terbaru-ojk-siapkan-relaksasi-kebijakan-awal-tahun-depan",
@@ -50,24 +68,6 @@
      "tautan": "http://investortrust.id/market/127021/ojk-bei-20-kali-temui-msci-cs-ini-hasil-lobi-pasar-modal-ri",
      "waktu": "2026-12-30T14:29:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Bareskrim Duga 11 Perusahaan BVI Raup Rp 10,6 Triliun dari Manipulasi Saham DSSA",
-     "tautan": "http://investortrust.id/market/127018/bareskrim-duga-11-perusahaan-bvi-raup-rp-10-6-triliun-dari-manipulasi-saham-dssa",
-     "waktu": "2026-12-30T13:54:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Tiga Tahun Beruntun, Prabowo Kembali Absen di Pembukaan Perdagangan BEI 2027",
-     "tautan": "http://investortrust.id/market/127013/tiga-tahun-beruntun-prabowo-kembali-absen-di-pembukaan-perdagangan-bei-2027",
-     "waktu": "2026-12-30T12:39:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "IHSG Ditutup Menguat 0,6% ke 5.151 di Akhir Perdagangan 2026",
-     "tautan": "http://investortrust.id/market/127022/ihsg-ditutup-menguat-0-6-ke-5151-di-akhir-perdagangan-2026",
-     "waktu": "2026-12-30T12:30:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,8 +77,26 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-31T07:34:42.584Z",
+   "diambil": "2026-12-31T15:53:21.893Z",
    "berita": [
+    {
+     "judul": "Persiapan Ganti Tahun, Kemenko Perekonomian dan Kemenkeu Bahas Persiapan Perizinan",
+     "tautan": "http://investortrust.id/macro/127091/persiapan-ganti-tahun-kemenko-perekonomian-dan-kemenkeu-bahas-persiapan-perizinan",
+     "waktu": "2026-12-31T11:04:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IPM Indonesia 2026 Naik Menjadi 76,59, Harapan Hidup Capai 74,68 Tahun",
+     "tautan": "http://investortrust.id/macro/127081/ipm-indonesia-2026-naik-menjadi-76-59-harapan-hidup-capai-74-68-tahun",
+     "waktu": "2026-12-31T08:44:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Ekspor Industri Pengolahan Naik Jadi US$ 182,8 Miliar, BPS: Hilirisasi Dorong Perubahan Struktur Ekonomi",
+     "tautan": "http://investortrust.id/macro/127076/ekspor-industri-pengolahan-naik-jadi-us-182-8-miliar-bps-hilirisasi-dorong-perubahan-struktur-ekonomi",
+     "waktu": "2026-12-31T08:00:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Rupiah Terpendam di Rp 18.499 per Dolar AS, Gubernur BI Fokus Stabilisasi Nilai Tukar Rupiah",
      "tautan": "http://investortrust.id/macro/127063/rupiah-terpendam-di-rp-18499-per-dolar-as-gubernur-bi-fokus-stabilisasi-nilai-tukar-rupiah",
@@ -120,24 +138,6 @@
      "tautan": "http://investortrust.id/macro/127019/demi-percepatan-menkeu-akan-tetapkan-perusahan-yang-kena-pnbp-tambahan",
      "waktu": "2026-12-30T14:00:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Ada Permintaan dan Dukungan \"Orang Berseragam\", Bikin Rokok Ilegal Marak Beredar di Jakarta",
-     "tautan": "http://investortrust.id/macro/127017/ada-permintaan-dan-dukungan-orang-berseragam-bikin-rokok-ilegal-marak-beredar-di-jakarta",
-     "waktu": "2026-12-30T13:48:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Realisasi Pendapatan Bea Cukai Jakarta di 2026 Lampaui Target, Capai Rp 668,88 Miliar",
-     "tautan": "http://investortrust.id/macro/126971/realisasi-pendapatan-bea-cukai-jakarta-di-2026-lampaui-target-capai-rp-668-88-miliar",
-     "waktu": "2026-12-30T08:39:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Kemenkeu Keluarkan Aturan Fasilitas Pajak PPh Final 0% untuk Penatausahaan Danantara",
-     "tautan": "http://investortrust.id/macro/126896/kemenkeu-keluarkan-aturan-fasilitas-pajak-pph-final-0-untuk-penatausahaan-danantara",
-     "waktu": "2026-12-29T13:13:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,8 +147,26 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-31T07:34:42.584Z",
+   "diambil": "2026-12-31T15:53:21.893Z",
    "berita": [
+    {
+     "judul": "Why has the US banned Chinese cars?",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-31T15:16:36.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+     "tautan": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-31T12:06:55.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Household energy bills forecast to fall in spring - but by just 1%",
+     "tautan": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-31T09:21:59.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Trump signs legislation to ban Chinese cars from US market",
      "tautan": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -156,9 +174,9 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-     "tautan": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-30T16:27:31.000Z",
+     "judul": "Bet365 boss gets £276m payout but profits fall",
+     "tautan": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-31T08:11:04.000Z",
      "situs": "BBC News"
     },
     {
@@ -168,15 +186,21 @@
      "situs": "BBC News"
     },
     {
+     "judul": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "tautan": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-30T15:32:19.000Z",
+     "situs": "BBC News"
+    },
+    {
      "judul": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
      "tautan": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-31T01:52:39.000Z",
      "situs": "BBC News"
     },
     {
-     "judul": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-30T15:32:19.000Z",
+     "judul": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "tautan": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-30T16:27:31.000Z",
      "situs": "BBC News"
     },
     {
@@ -213,30 +237,6 @@
      "judul": "Trump says he will not sign bill that puts tight limits on AI chip exports",
      "tautan": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-28T08:29:23.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "tautan": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-28T03:37:58.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-     "tautan": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-27T19:16:26.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Boxing Day sales footfall down 11% year on year",
-     "tautan": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-26T18:08:04.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Historic Paris BHV department store closes after 170 years",
-     "tautan": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-27T16:09:39.000Z",
      "situs": "BBC News"
     }
    ]
