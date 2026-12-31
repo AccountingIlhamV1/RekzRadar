@@ -1,14 +1,56 @@
 {
- "diperbarui": "2026-12-30T19:47:05.934Z",
+ "diperbarui": "2026-12-31T00:45:56.456Z",
  "sumber": [
   {
    "id": "pasar",
    "nama": "Pasar (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-30T12:04:54.368Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-31T00:45:56.456Z",
    "berita": [
+    {
+     "judul": "Transaksi Saham Cetak Rekor, Dana IPO Anjlok 85,8%",
+     "tautan": "http://investortrust.id/market/127032/transaksi-saham-cetak-rekor-dana-ipo-anjlok-85-8",
+     "waktu": "2026-12-31T00:02:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Hasan Fawzi: Tahun 2027 Jadi Tahun Pembuktian Reformasi Pasar Modal",
+     "tautan": "http://investortrust.id/market/127029/hasan-fawzi-tahun-2027-jadi-tahun-pembuktian-reformasi-pasar-modal",
+     "waktu": "2026-12-30T23:27:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "OJK: 3 Tersangka Manipulasi Saham DSSA Masih Diburu Polisi",
+     "tautan": "http://investortrust.id/market/127023/ojk-3-tersangka-manipulasi-saham-dssa-masih-diburu-polisi",
+     "waktu": "2026-12-30T14:34:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "OJK-BEI 20 Kali Temui MSCI Cs, Ini Hasil Lobi Pasar Modal RI",
+     "tautan": "http://investortrust.id/market/127021/ojk-bei-20-kali-temui-msci-cs-ini-hasil-lobi-pasar-modal-ri",
+     "waktu": "2026-12-30T14:29:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Bareskrim Duga 11 Perusahaan BVI Raup Rp 10,6 Triliun dari Manipulasi Saham DSSA",
+     "tautan": "http://investortrust.id/market/127018/bareskrim-duga-11-perusahaan-bvi-raup-rp-10-6-triliun-dari-manipulasi-saham-dssa",
+     "waktu": "2026-12-30T13:54:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Tiga Tahun Beruntun, Prabowo Kembali Absen di Pembukaan Perdagangan BEI 2027",
+     "tautan": "http://investortrust.id/market/127013/tiga-tahun-beruntun-prabowo-kembali-absen-di-pembukaan-perdagangan-bei-2027",
+     "waktu": "2026-12-30T12:39:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "IHSG Ditutup Menguat 0,6% ke 5.151 di Akhir Perdagangan 2026",
+     "tautan": "http://investortrust.id/market/127022/ihsg-ditutup-menguat-0-6-ke-5151-di-akhir-perdagangan-2026",
+     "waktu": "2026-12-30T12:30:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "BYD Reaches 60% Local Content on Seven Indonesia EV Variants as Chinese Carmakers Erode Japanese Dominance",
      "tautan": "http://investortrust.id/market/127009/byd-reaches-60-local-content-on-seven-indonesia-ev-variants-as-chinese-carmakers-erode-japanese-dominance",
@@ -26,48 +68,6 @@
      "tautan": "http://investortrust.id/market/127001/police-uncover-rp-106-trillion-dssa-manipulation-and-minna-padi-fraud-as-jakarta-tries-to-satiate-msci",
      "waktu": "2026-12-30T10:29:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Bareskrim Beberkan Modus Insider Trading Minna Padi Aset Manajemen",
-     "tautan": "http://investortrust.id/market/126995/bareskrim-beberkan-modus-insider-trading-minna-padi-aset-manajemen",
-     "waktu": "2026-12-30T09:59:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Superior Prima (BLES) Optimistis Jaga Momentum Positif hingga Akhir 2026",
-     "tautan": "http://investortrust.id/market/126993/superior-prima-bles-optimistis-jaga-momentum-positif-hingga-akhir-2026",
-     "waktu": "2026-12-30T09:49:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "IHSG 2026 Ditutup pada 5.151, Merosot 43,6% dari Level Tertingginya",
-     "tautan": "http://investortrust.id/market/126990/ihsg-2026-ditutup-pada-5151-merosot-43-6-dari-level-tertingginya",
-     "waktu": "2026-12-30T09:37:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "BEI Catat 35,9 Juta Investor Sepanjang 2026, Penghimpunan Dana Tembus Rp226,5 Triliun",
-     "tautan": "http://investortrust.id/market/126988/bei-catat-35-9-juta-investor-sepanjang-2026-penghimpunan-dana-tembus-rp226-5-triliun",
-     "waktu": "2026-12-30T09:30:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Inovasi AI Indo Premier untuk Bantu Investor Baca Arah Pasar Diapresiasi Global",
-     "tautan": "http://investortrust.id/market/126982/inovasi-ai-ipot-untuk-bantu-investor-baca-arah-pasar-diapresiasi-global",
-     "waktu": "2026-12-30T09:16:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Ekspansi ke Balikpapan, Indonesia Paradise (INPP) Mulai Proyek 88 Plaza",
-     "tautan": "http://investortrust.id/market/126981/ekspansi-ke-balikpapan-indonesia-paradise-inpp-mulai-proyek-88-plaza",
-     "waktu": "2026-12-30T09:12:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Bos BEI Klaim Bursa RI Kini Paling Transparan di Dunia",
-     "tautan": "http://investortrust.id/market/126970/bos-bei-klaim-bursa-ri-kini-paling-transparan-di-dunia",
-     "waktu": "2026-12-30T08:32:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -75,10 +75,28 @@
    "id": "makro",
    "nama": "Makro (Indonesia)",
    "bahasa": "id",
-   "status": "gagal",
-   "pesan": "HTTP 429",
-   "diambil": "2026-12-30T12:04:54.368Z",
+   "status": "ok",
+   "pesan": "",
+   "diambil": "2026-12-31T00:45:56.456Z",
    "berita": [
+    {
+     "judul": "Arah Perubahan Paradigma Kebijakan Moneter The Fed",
+     "tautan": "http://investortrust.id/macro/127030/arah-perubahan-paradigma-kebijakan-moneter-the-fed",
+     "waktu": "2026-12-30T23:55:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Demi Percepatan, Menkeu akan Tetapkan Perusahan yang Kena PNBP Tambahan",
+     "tautan": "http://investortrust.id/macro/127019/demi-percepatan-menkeu-akan-tetapkan-perusahan-yang-kena-pnbp-tambahan",
+     "waktu": "2026-12-30T14:00:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Ada Permintaan dan Dukungan \"Orang Berseragam\", Bikin Rokok Ilegal Marak Beredar di Jakarta",
+     "tautan": "http://investortrust.id/macro/127017/ada-permintaan-dan-dukungan-orang-berseragam-bikin-rokok-ilegal-marak-beredar-di-jakarta",
+     "waktu": "2026-12-30T13:48:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Realisasi Pendapatan Bea Cukai Jakarta di 2026 Lampaui Target, Capai Rp 668,88 Miliar",
      "tautan": "http://investortrust.id/macro/126971/realisasi-pendapatan-bea-cukai-jakarta-di-2026-lampaui-target-capai-rp-668-88-miliar",
@@ -120,24 +138,6 @@
      "tautan": "http://investortrust.id/macro/126832/cinema-xxi-operator-weighs-rights-issue-to-meet-free-float-mandate-as-shares-trade-near-year-lows",
      "waktu": "2026-12-29T02:02:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Konsep “Defense Support Economy” Ala Menhan Sjafrie Sjamsoeddin",
-     "tautan": "http://investortrust.id/macro/126821/konsep-defense-support-economy-ala-menhan-sjafrie-sjamsoeddin",
-     "waktu": "2026-12-28T15:16:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Rupiah Melemah 0,13% ke Posisi Rp 18.444 per Dolar AS",
-     "tautan": "http://investortrust.id/macro/126762/rupiah-melemah-0-13-ke-posisi-rp-18444-per-dolar-as",
-     "waktu": "2026-12-28T02:39:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "BI Beri Kelonggaran Dokumen 'Underlying' untuk Eksportir yang Butuh Valas",
-     "tautan": "http://investortrust.id/macro/126631/bi-beri-kelonggaran-dokumen-underlying-untuk-eksportir-yang-butuh-valas",
-     "waktu": "2026-12-24T13:01:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2026-12-30T19:47:05.934Z",
+   "diambil": "2026-12-31T00:45:56.456Z",
    "berita": [
     {
      "judul": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
