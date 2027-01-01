@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T02:20:06.064Z",
+ "diperbarui": "2027-01-01T09:58:08.963Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,20 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T02:20:06.064Z",
+   "diambil": "2027-01-01T09:58:08.963Z",
    "berita": [
+    {
+     "judul": "Bank Indonesia Prioritizes Rupiah Stability as Currency Slides Near Rp 18,499 per Dollar",
+     "tautan": "http://investortrust.id/market/127126/bank-indonesia-prioritizes-rupiah-stability-as-currency-slides-near-rp-18-499-per-dollar",
+     "waktu": "2027-01-01T03:37:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Indonesia Pledges Nvidia Chip Safeguards, Data Center Expansion in U.S. Tech Push",
+     "tautan": "http://investortrust.id/market/127125/indonesia-pledges-nvidia-chip-safeguards-data-center-expansion-in-us-tech-push",
+     "waktu": "2027-01-01T02:57:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "OJK Hits Five Indonesian Brokerages and 17 Executives With Rp 20.88 Billion Fines and License Freezes",
      "tautan": "http://investortrust.id/market/127102/ojk-hits-five-indonesian-brokerages-and-17-executives-with-rp-2088-billion-fines-and-license-freezes",
@@ -56,18 +68,6 @@
      "tautan": "http://investortrust.id/market/127029/hasan-fawzi-tahun-2027-jadi-tahun-pembuktian-reformasi-pasar-modal",
      "waktu": "2026-12-30T23:27:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "OJK: 3 Tersangka Manipulasi Saham DSSA Masih Diburu Polisi",
-     "tautan": "http://investortrust.id/market/127023/ojk-3-tersangka-manipulasi-saham-dssa-masih-diburu-polisi",
-     "waktu": "2026-12-30T14:34:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "OJK-BEI 20 Kali Temui MSCI Cs, Ini Hasil Lobi Pasar Modal RI",
-     "tautan": "http://investortrust.id/market/127021/ojk-bei-20-kali-temui-msci-cs-ini-hasil-lobi-pasar-modal-ri",
-     "waktu": "2026-12-30T14:29:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T02:20:06.064Z",
+   "diambil": "2027-01-01T09:58:08.963Z",
    "berita": [
     {
      "judul": "Persiapan Ganti Tahun, Kemenko Perekonomian dan Kemenkeu Bahas Persiapan Perizinan",
@@ -147,8 +147,20 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T02:20:06.064Z",
+   "diambil": "2027-01-01T09:58:08.963Z",
    "berita": [
+    {
+     "judul": "Energy bills rise for millions as higher prices kick in",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2027-01-01T09:24:42.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "tautan": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2027-01-01T04:10:27.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Why has the US banned Chinese cars?",
      "tautan": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
@@ -159,12 +171,6 @@
      "judul": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
      "tautan": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-31T12:06:55.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Household energy bills forecast to fall in spring - but by just 1%",
-     "tautan": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-31T09:21:59.000Z",
      "situs": "BBC News"
     },
     {
@@ -183,6 +189,12 @@
      "judul": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
      "tautan": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-31T00:07:05.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Household energy bills forecast to fall in spring - but by just 1%",
+     "tautan": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-31T09:21:59.000Z",
      "situs": "BBC News"
     },
     {
@@ -225,18 +237,6 @@
      "judul": "India's biggest corporate feuds that went public in 2026",
      "tautan": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-30T01:40:10.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "'I'm not a size 10!' - Your rights to return Christmas presents",
-     "tautan": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-28T09:25:52.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "tautan": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-28T08:29:23.000Z",
      "situs": "BBC News"
     }
    ]
