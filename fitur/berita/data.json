@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T09:58:08.963Z",
+ "diperbarui": "2027-01-01T17:57:01.079Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T09:58:08.963Z",
+   "diambil": "2027-01-01T17:57:01.079Z",
    "berita": [
     {
      "judul": "Bank Indonesia Prioritizes Rupiah Stability as Currency Slides Near Rp 18,499 per Dollar",
@@ -77,8 +77,20 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T09:58:08.963Z",
+   "diambil": "2027-01-01T17:57:01.079Z",
    "berita": [
+    {
+     "judul": "Indonesia dalam Angka 2026: Ekonomi Bertumbuh, Kualitas Hidup Membaik",
+     "tautan": "http://investortrust.id/macro/127147/indonesia-dalam-angka-2026-ekonomi-bertumbuh-kualitas-hidup-membaik",
+     "waktu": "2027-01-01T10:14:00.000Z",
+     "situs": "Investortrust"
+    },
+    {
+     "judul": "Kas Negara TA 2026 Resmi Ditutup, Menkeu Dorong Modern Treasury Operation di 2027",
+     "tautan": "http://investortrust.id/macro/127146/kas-negara-ta-2026-resmi-ditutup-menkeu-dorong-modern-treasury-operation-di-2027",
+     "waktu": "2027-01-01T10:01:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Persiapan Ganti Tahun, Kemenko Perekonomian dan Kemenkeu Bahas Persiapan Perizinan",
      "tautan": "http://investortrust.id/macro/127091/persiapan-ganti-tahun-kemenko-perekonomian-dan-kemenkeu-bahas-persiapan-perizinan",
@@ -126,18 +138,6 @@
      "tautan": "http://investortrust.id/macro/127042/refleksi-2026-ekonomi-tumbuh-kepercayaan-tergerus",
      "waktu": "2026-12-31T03:45:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Arah Perubahan Paradigma Kebijakan Moneter The Fed",
-     "tautan": "http://investortrust.id/macro/127030/arah-perubahan-paradigma-kebijakan-moneter-the-fed",
-     "waktu": "2026-12-30T23:55:00.000Z",
-     "situs": "Investortrust"
-    },
-    {
-     "judul": "Demi Percepatan, Menkeu akan Tetapkan Perusahan yang Kena PNBP Tambahan",
-     "tautan": "http://investortrust.id/macro/127019/demi-percepatan-menkeu-akan-tetapkan-perusahan-yang-kena-pnbp-tambahan",
-     "waktu": "2026-12-30T14:00:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,12 +147,12 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T09:58:08.963Z",
+   "diambil": "2027-01-01T17:57:01.079Z",
    "berita": [
     {
-     "judul": "Energy bills rise for millions as higher prices kick in",
+     "judul": "Energy bills rise for millions as price cap jumps by 26%",
      "tautan": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2027-01-01T09:24:42.000Z",
+     "waktu": "2027-01-01T10:43:50.000Z",
      "situs": "BBC News"
     },
     {
