@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T23:13:41.724Z",
+ "diperbarui": "2027-01-02T03:33:59.868Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T23:13:41.724Z",
+   "diambil": "2027-01-02T03:33:59.868Z",
    "berita": [
     {
      "judul": "Bank Indonesia Prioritizes Rupiah Stability as Currency Slides Near Rp 18,499 per Dollar",
@@ -77,8 +77,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T23:13:41.724Z",
+   "diambil": "2027-01-02T03:33:59.868Z",
    "berita": [
+    {
+     "judul": "Mengendalikan Risiko Lonjakan Subsidi Energi",
+     "tautan": "http://investortrust.id/macro/127166/mengendalikan-risiko-lonjakan-subsidi-energi",
+     "waktu": "2027-01-02T01:25:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Indonesia dalam Angka 2026: Ekonomi Bertumbuh, Kualitas Hidup Membaik",
      "tautan": "http://investortrust.id/macro/127147/indonesia-dalam-angka-2026-ekonomi-bertumbuh-kualitas-hidup-membaik",
@@ -132,12 +138,6 @@
      "tautan": "http://investortrust.id/macro/127046/akhir-tahun-bergerak-menguat-di-tengah-sentimen-hawkish-the-fed",
      "waktu": "2026-12-31T04:28:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Refleksi 2026: Ekonomi Tumbuh, Kepercayaan Tergerus",
-     "tautan": "http://investortrust.id/macro/127042/refleksi-2026-ekonomi-tumbuh-kepercayaan-tergerus",
-     "waktu": "2026-12-31T03:45:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-01T23:13:41.724Z",
+   "diambil": "2027-01-02T03:33:59.868Z",
    "berita": [
     {
      "judul": "Energy bills rise for millions as price cap jumps by 26%",
