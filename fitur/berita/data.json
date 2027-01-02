@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-02T10:59:09.437Z",
+ "diperbarui": "2027-01-02T17:16:48.772Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,7 +7,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-02T10:59:09.437Z",
+   "diambil": "2027-01-02T17:16:48.772Z",
    "berita": [
     {
      "judul": "Renewed U.S. and Israeli Strikes on Iran Threaten Indonesia's Fuel Subsidy Burden and Twin Deficit",
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-02T10:59:09.437Z",
+   "diambil": "2027-01-02T17:16:48.772Z",
    "berita": [
     {
      "judul": "Mengendalikan Risiko Lonjakan Subsidi Energi",
@@ -147,8 +147,20 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-02T10:59:09.437Z",
+   "diambil": "2027-01-02T17:16:48.772Z",
    "berita": [
+    {
+     "judul": "Middle East conflict could tip world closer to recession, economist warns",
+     "tautan": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2027-01-02T10:51:56.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "How Pepsi lost its fizz in the soda wars",
+     "tautan": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+     "waktu": "2027-01-02T01:07:52.000Z",
+     "situs": "BBC News"
+    },
     {
      "judul": "Energy bills rise for millions as price cap jumps by 26%",
      "tautan": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -180,15 +192,15 @@
      "situs": "BBC News"
     },
     {
-     "judul": "Bet365 boss gets £276m payout but profits fall",
-     "tautan": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-31T08:11:04.000Z",
-     "situs": "BBC News"
-    },
-    {
      "judul": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
      "tautan": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-31T00:07:05.000Z",
+     "situs": "BBC News"
+    },
+    {
+     "judul": "Bet365 boss gets £276m payout but profits fall",
+     "tautan": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+     "waktu": "2026-12-31T08:11:04.000Z",
      "situs": "BBC News"
     },
     {
@@ -225,18 +237,6 @@
      "judul": "The end of the world? Why some experts are worried - and others aren't",
      "tautan": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
      "waktu": "2026-12-30T01:03:49.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "Discount retailer Poundstretcher on brink of administration",
-     "tautan": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-29T16:18:28.000Z",
-     "situs": "BBC News"
-    },
-    {
-     "judul": "India's biggest corporate feuds that went public in 2026",
-     "tautan": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-     "waktu": "2026-12-30T01:40:10.000Z",
      "situs": "BBC News"
     }
    ]
