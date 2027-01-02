@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-02T03:33:59.868Z",
+ "diperbarui": "2027-01-02T10:59:09.437Z",
  "sumber": [
   {
    "id": "pasar",
@@ -7,8 +7,14 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-02T03:33:59.868Z",
+   "diambil": "2027-01-02T10:59:09.437Z",
    "berita": [
+    {
+     "judul": "Renewed U.S. and Israeli Strikes on Iran Threaten Indonesia's Fuel Subsidy Burden and Twin Deficit",
+     "tautan": "http://investortrust.id/market/127183/renewed-us-and-israeli-strikes-on-iran-threaten-indonesias-fuel-subsidy-burden-and-twin-deficit",
+     "waktu": "2027-01-02T09:06:00.000Z",
+     "situs": "Investortrust"
+    },
     {
      "judul": "Bank Indonesia Prioritizes Rupiah Stability as Currency Slides Near Rp 18,499 per Dollar",
      "tautan": "http://investortrust.id/market/127126/bank-indonesia-prioritizes-rupiah-stability-as-currency-slides-near-rp-18-499-per-dollar",
@@ -62,12 +68,6 @@
      "tautan": "http://investortrust.id/market/127032/transaksi-saham-cetak-rekor-dana-ipo-anjlok-85-8",
      "waktu": "2026-12-31T00:02:00.000Z",
      "situs": "Investortrust"
-    },
-    {
-     "judul": "Hasan Fawzi: Tahun 2027 Jadi Tahun Pembuktian Reformasi Pasar Modal",
-     "tautan": "http://investortrust.id/market/127029/hasan-fawzi-tahun-2027-jadi-tahun-pembuktian-reformasi-pasar-modal",
-     "waktu": "2026-12-30T23:27:00.000Z",
-     "situs": "Investortrust"
     }
    ]
   },
@@ -77,7 +77,7 @@
    "bahasa": "id",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-02T03:33:59.868Z",
+   "diambil": "2027-01-02T10:59:09.437Z",
    "berita": [
     {
      "judul": "Mengendalikan Risiko Lonjakan Subsidi Energi",
@@ -147,7 +147,7 @@
    "bahasa": "en",
    "status": "ok",
    "pesan": "",
-   "diambil": "2027-01-02T03:33:59.868Z",
+   "diambil": "2027-01-02T10:59:09.437Z",
    "berita": [
     {
      "judul": "Energy bills rise for millions as price cap jumps by 26%",
